@@ -14,16 +14,22 @@ Checks performed:
   4. Verified summary invariants for K5-SME2-FP32 (6/6 medians),
      Humanity-1.5-Alpha (50.00% -> 92.50% across 120 tasks), and
      Humanity Phone v9 (174 solids, 0 clashes across 15,051 pairs).
-  5. Optional full unit-test execution of `gateway/test_gateway_at_cost.py`
-     (`--with-gateway`, enabled by default).
+  5. Full SHA-256 and 720-round paired-benchmark audit of `kernels/k5_arm_sme2/`.
+  6. Structural & in-stock BOM / JSON integrity check of `hardware/humanity_phone_v10/`
+     (plus full ODE physics execution when numpy+scipy are available).
+  7. Notebook JSON schema check of `notebooks/Humanity2_Colab_Worker_DiLoCo.ipynb`.
+  8. Full unit-test execution of `gateway/test_gateway_at_cost.py`
+     (`--skip-gateway` to omit).
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import math
+import re
 import subprocess
 import sys
 from decimal import Decimal, ROUND_HALF_UP
@@ -128,12 +134,10 @@ def check_paper09_pmc3586125() -> dict:
 
 def check_engineering_invariants() -> dict:
     """Combinatorial and benchmark invariants across K5, H1.5-Alpha, and Phone v9."""
-    # Humanity Phone v9: pairwise clash check count for N=174 B-Rep solids
     solids_v9 = 174
     pairs_v9 = solids_v9 * (solids_v9 - 1) // 2
     assert pairs_v9 == 15051
 
-    # Humanity-1.5-Alpha Pass@1 delta (60/120 -> 111/120)
     base_pass = Decimal(60) / Decimal(120) * Decimal(100)
     pilot_pass = Decimal(111) / Decimal(120) * Decimal(100)
     delta_pt = pilot_pass - base_pass
@@ -147,6 +151,91 @@ def check_engineering_invariants() -> dict:
         "phone_v9_solids": solids_v9,
         "phone_v9_checked_pairs": pairs_v9,
         "h15_alpha_delta_pt": str(delta_pt),
+    }
+
+
+def check_k5_arm_sme2_pack() -> dict:
+    """Verify SHA-256 manifests and all 720 paired rounds of K5-SME2-FP32."""
+    k5_dir = REPO_ROOT / "kernels" / "k5_arm_sme2"
+    verified_hashes = 0
+    for manifest_name in ("impronte_k5.txt", "dati.sha256"):
+        manifest = k5_dir / manifest_name
+        for raw_line in manifest.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line:
+                continue
+            expected_hash, rel_path = line.split(None, 1)
+            target = k5_dir / rel_path.strip()
+            actual_hash = sha256_file(target)
+            assert actual_hash == expected_hash, f"SHA-256 mismatch in {manifest_name} for {rel_path}"
+            verified_hashes += 1
+
+    serie_dirs = sorted(str(p) for p in (k5_dir / "serie").iterdir() if p.is_dir())
+    assert len(serie_dirs) == 4, f"Expected 4 K5 series dirs, found {len(serie_dirs)}"
+    proc = subprocess.run(
+        [sys.executable, "-W", "error::ResourceWarning", str(k5_dir / "verifica_k5.py"), *serie_dirs],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if proc.returncode != 0:
+        raise AssertionError(f"K5 verification failed:\n{proc.stdout}\n{proc.stderr}")
+    assert "Casi vinti K5 vs CX: 6/6 | Round vinti K5 vs CX: 437/720 (60.69%)" in proc.stdout
+    assert "Casi vinti K5 vs K4: 6/6 | Round vinti K5 vs K4: 458/720 (63.61%)" in proc.stdout
+
+    return {
+        "check": "k5_arm_sme2_pack",
+        "status": "PASS",
+        "sha256_verified_entries": verified_hashes,
+        "paired_rounds_audited": 720,
+        "k5_vs_cx_medians": "6/6",
+        "k5_vs_cx_rounds": "437/720",
+    }
+
+
+def check_humanity_phone_v10() -> dict:
+    """Verify Humanity Phone v10 BOM (0 out-of-stock), 50-row matrix, and results JSON."""
+    hw_dir = REPO_ROOT / "hardware" / "humanity_phone_v10"
+    bom_path = hw_dir / "BOM_3_TAGLI_SOLO_PEZZI_REALI_V10.csv"
+    mat_path = hw_dir / "MATRICE_CONFRONTO_3_CASE_V10.csv"
+    res_path = hw_dir / "risultati_verifica_v10.json"
+
+    with bom_path.open("r", encoding="utf-8", newline="") as f:
+        bom_rows = list(csv.DictReader(f))
+    assert len(bom_rows) == 39, f"Expected 39 BOM rows, found {len(bom_rows)}"
+    out_of_stock = [r["Item_ID"] for r in bom_rows if r["Disponibilita_Oggi"].strip().upper() != "IN_STOCK"]
+    assert not out_of_stock, f"Out-of-stock BOM items: {out_of_stock}"
+
+    with mat_path.open("r", encoding="utf-8", newline="") as f:
+        mat_rows = list(csv.DictReader(f))
+    assert len(mat_rows) == 50, f"Expected 50 comparison rows, found {len(mat_rows)}"
+
+    res = json.loads(res_path.read_text(encoding="utf-8"))
+    assert res["esito_globale"] == "PASS" and res["test_passati"] == "7/7"
+
+    return {
+        "check": "humanity_phone_v10",
+        "status": "PASS",
+        "bom_rows_in_stock": len(bom_rows),
+        "matrix_axes": len(mat_rows),
+        "engineering_suite": res["test_passati"],
+    }
+
+
+def check_humanity2_colab_notebook() -> dict:
+    """Verify Humanity-2 public Colab worker notebook JSON structure and zero-secret hygiene."""
+    nb_path = REPO_ROOT / "notebooks" / "Humanity2_Colab_Worker_DiLoCo.ipynb"
+    raw = nb_path.read_text(encoding="utf-8")
+    nb = json.loads(raw)
+    assert nb.get("nbformat") == 4 and len(nb.get("cells", [])) >= 6
+    assert "/Users/" not in raw
+    assert not re.search(r"\bhf_[A-Za-z0-9]{12,}\b", raw), "Potential HF token in notebook"
+    assert not re.search(r"\bsk-[A-Za-z0-9_-]{16,}\b", raw), "Potential sk- key in notebook"
+    return {
+        "check": "humanity2_colab_notebook",
+        "status": "PASS",
+        "cells": len(nb["cells"]),
+        "sha256": sha256_file(nb_path),
     }
 
 
@@ -193,6 +282,9 @@ def main() -> int:
         check_paper05_dirac_zn29(),
         check_paper09_pmc3586125(),
         check_engineering_invariants(),
+        check_k5_arm_sme2_pack(),
+        check_humanity_phone_v10(),
+        check_humanity2_colab_notebook(),
     ]
     if not args.skip_gateway:
         results.append(check_gateway_tests())

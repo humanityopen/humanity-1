@@ -1,0 +1,56 @@
+=== SHA-256 binario ===
+f5c38e59ecc3fd88f28974d39269b6749a7af8504b62be30d0437bd43691b32c  serie/gara-JsJFZp/gara_k5
+=== Librerie dinamiche (otool -L) ===
+serie/gara-JsJFZp/gara_k5:
+	/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2200.27.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.0.0)
+=== Simboli non definiti sospetti (nm -u) ===
+_cblas_dgemm$NEWLAPACK
+=== Chiamate bl dentro i percorsi cronometrati (k4, cx, k5, _batch32, _k5_*) ===
+__Z5checkb: 0x100009a88 ; symbol stub for: _cblas_dgemm$NEWLAPACK
+__ZN11humanity_k58evaluateEv: 0x100009a58 ; symbol stub for: ___stack_chk_fail
+__ZN11humanity_k58evaluateEv: 0x100009a64 ; symbol stub for: _abort
+__ZN11humanity_k58evaluateEv: __ZN11humanity_k5L11pv_panel_k5EiibPKfS1_S1_S1_PfS2_
+__ZN11humanity_k58evaluateEv: __ZN11humanity_k5L13gemm_panel_k5EPKfS1_Pf
+__ZN11humanity_k58evaluateEv: __ZN11humanity_k5L13pack_w_k5_smeEiPKhPKfPf
+__ZN11humanity_k58evaluateEv: __ZN11humanity_k5L15prescale_ws_f64EiPKfPfd
+__ZN11humanity_k58evaluateEv: __ZN11humanity_k5L15softmax_k5_neonEiibPfS0_S0_S0_S0_
+__ZN11humanity_k58evaluateEv: __ZN11humanity_k5L9pack_a_k5EPKfPf
+__ZN11humanity_k5L11pv_panel_k5EiibPKfS1_S1_S1_PfS2_: ___arm_tpidr2_save
+__ZN11humanity_k5L11pv_panel_k5EiibPKfS1_S1_S1_PfS2_: _k5_pv_panel_64
+__ZN11humanity_k5L13gemm_panel_k5EPKfS1_Pf: ___arm_tpidr2_save
+__ZN11humanity_k5L13gemm_panel_k5EPKfS1_Pf: _k5_gemm2v_panel
+__ZN11humanity_k5L13pack_w_k5_smeEiPKhPKfPf: ___arm_tpidr2_save
+__ZN11humanity_k5L13pack_w_k5_smeEiPKhPKfPf: _k5_pack_w_panel_2v
+__ZN11humanity_k5L15softmax_k5_neonEiibPfS0_S0_S0_S0_: 0x100009a58 ; symbol stub for: ___stack_chk_fail
+__ZN11humanity_k5L15softmax_k5_neonEiibPfS0_S0_S0_S0_: _k5_softmax_exp_panel_64
+__ZN11humanity_k5L9pack_a_k5EPKfPf: ___arm_tpidr2_save
+__ZN11humanity_k5L9pack_a_k5EPKfPf: _k5_pack_a_2v
+__ZN17humanity_sme_fp328evaluateEv: 0x100009a58 ; symbol stub for: ___stack_chk_fail
+__ZN17humanity_sme_fp328evaluateEv: 0x100009a64 ; symbol stub for: _abort
+__ZN17humanity_sme_fp328evaluateEv: __ZN17humanity_sme_fp32L10pack_a_ld2EPKfPf
+__ZN17humanity_sme_fp328evaluateEv: __ZN17humanity_sme_fp32L12pack_w_nozipEiPKhPKfPfd
+__ZN17humanity_sme_fp328evaluateEv: __ZN17humanity_sme_fp32L12pv_panel_smeEiibPKfS1_S1_S1_PfS2_
+__ZN17humanity_sme_fp328evaluateEv: __ZN17humanity_sme_fp32L14gemm_panel_colEPKfS1_Pf
+__ZN17humanity_sme_fp328evaluateEv: __ZN17humanity_sme_fp32L18softmax_neon_cheb6EiibPfS0_S0_S0_S0_
+__ZN17humanity_sme_fp32L10pack_a_ld2EPKfPf: ___arm_tpidr2_save
+__ZN17humanity_sme_fp32L12pack_w_nozipEiPKhPKfPfd: ___arm_tpidr2_save
+__ZN17humanity_sme_fp32L12pv_panel_smeEiibPKfS1_S1_S1_PfS2_: ___arm_tpidr2_save
+__ZN17humanity_sme_fp32L14gemm_panel_colEPKfS1_Pf: ___arm_tpidr2_save
+__ZN8codex_s38evaluateEv: 0x100009a58 ; symbol stub for: ___stack_chk_fail
+__ZN8codex_s38evaluateEv: 0x100009a64 ; symbol stub for: _abort
+__ZN8codex_s38evaluateEv: __ZN17humanity_sme_fp32L10pack_a_ld2EPKfPf
+__ZN8codex_s38evaluateEv: __ZN17humanity_sme_fp32L12pack_w_nozipEiPKhPKfPfd
+__ZN8codex_s38evaluateEv: __ZN17humanity_sme_fp32L12pv_panel_smeEiibPKfS1_S1_S1_PfS2_
+__ZN8codex_s38evaluateEv: __ZN8codex_s3L18softmax_neon_cheb6EiibPfS0_S0_S0_S0_
+__ZN8codex_s38evaluateEv: __ZN8codex_s3L5panelEPKfS1_Pf
+__ZN8codex_s3L5panelEPKfS1_Pf: ___arm_tpidr2_save
+__ZN8codex_s3L5panelEPKfS1_Pf: _batch32
+=== Conteggio istruzioni microkernel assembly ===
+_batch32                     fmopa=  80 ld1w=  40 ld1b=   0 st1w=  16 fmla=   0 bl=0
+_k5_gemm2v_panel             fmopa=  80 ld1w=  40 ld1b=   0 st1w=  16 fmla=   0 bl=0
+_k5_pack_a_2v                fmopa=   0 ld1w=   8 ld1b=   0 st1w=  64 fmla=   0 bl=0
+_k5_pack_w_panel_2v          fmopa=   0 ld1w=   0 ld1b=  16 st1w=  64 fmla=   0 bl=0
+_k5_pv_panel_64              fmopa=  36 ld1w=  31 ld1b=   0 st1w=  32 fmla=   0 bl=0
+_k5_softmax_exp_panel_64     fmopa=   0 ld1w=   0 ld1b=   0 st1w=   0 fmla=  56 bl=0

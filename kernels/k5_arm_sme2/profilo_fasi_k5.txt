@@ -1,0 +1,7 @@
+=== PROFILO APPAIATO FASE-PER-FASE: CODEX CX vs HUMANITYAI K5-SME2-FP32 (40 round) ===
+TOTALE     | CX_med=16.4535 (min 11.6223) | K5_med=15.8440 (min 9.6203) | med(CX-K5)=+0.9590 ms | vsCX= +3.70%
+1.pack_a   | CX_med= 0.4488 (min 0.3255) | K5_med= 0.3902 (min 0.2719) | med(CX-K5)=+0.0531 ms | vsCX=+13.05%
+2.pack_w   | CX_med= 0.5620 (min 0.4769) | K5_med= 0.3997 (min 0.3474) | med(CX-K5)=+0.1587 ms | vsCX=+28.87%
+3.GEMM     | CX_med=14.0546 (min 8.4068) | K5_med=13.6508 (min 7.6231) | med(CX-K5)=+0.4966 ms | vsCX= +2.87%
+4.Softmax  | CX_med= 0.9000 (min 0.7484) | K5_med= 0.7883 (min 0.6635) | med(CX-K5)=+0.0924 ms | vsCX=+12.41%
+5.P x V    | CX_med= 0.6853 (min 0.5182) | K5_med= 0.5552 (min 0.3942) | med(CX-K5)=+0.1300 ms | vsCX=+18.99%

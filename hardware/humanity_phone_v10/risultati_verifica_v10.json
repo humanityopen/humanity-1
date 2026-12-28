@@ -1,0 +1,336 @@
+{
+  "progetto": "Humanity Phone v10 (H10-Uno / H10-Due / H10-Spina)",
+  "verificato_il": "2026-12-28 18:20:07 CET",
+  "python_igiene": "-W error::ResourceWarning (0 warning)",
+  "esito_globale": "PASS",
+  "test_passati": "7/7",
+  "percentuale_pass": 100.0,
+  "dettagli": [
+    {
+      "codice": "T01_BOM_MASSA_CG",
+      "titolo": "Coerenza BOM 100% In-Stock, Prezzi 1pz/10k, Masse e Baricentro 3 Tagli",
+      "passato": true,
+      "metriche": {
+        "totale_righe_bom": 39,
+        "pezzi_esauriti": [],
+        "codici_kit_o_finti": [],
+        "tagli": {
+          "H10-Uno": {
+            "costo_prototipo_1pz_eur": 168.4,
+            "soglia_prototipo_eur": 180.0,
+            "massa_prototipo_g": 254.1,
+            "bom_serie_10k_eur": 71.85,
+            "nre_ammort_10k_eur": 12.0,
+            "residuo_netto_post_iva_siae_eur": 116.06,
+            "margine_industriale_10k_eur": 32.21,
+            "massa_serie_g": 198.0,
+            "baricentro_mm": {
+              "x": -0.5,
+              "y": -0.27,
+              "z": 0.43
+            },
+            "dimensioni_mm": [
+              77.5,
+              165.0,
+              10.6
+            ],
+            "pass": true
+          },
+          "H10-Due": {
+            "costo_prototipo_1pz_eur": 279.6,
+            "soglia_prototipo_eur": 350.0,
+            "massa_prototipo_g": 232.0,
+            "bom_serie_10k_eur": 162.4,
+            "nre_ammort_10k_eur": 14.0,
+            "residuo_netto_post_iva_siae_eur": 277.43,
+            "margine_industriale_10k_eur": 101.03,
+            "massa_serie_g": 206.0,
+            "baricentro_mm": {
+              "x": -0.58,
+              "y": 0.8,
+              "z": 0.34
+            },
+            "dimensioni_mm": [
+              75.8,
+              159.4,
+              10.2
+            ],
+            "pass": true
+          },
+          "H10-Spina": {
+            "costo_prototipo_1pz_eur": 722.8,
+            "soglia_prototipo_eur": 750.0,
+            "massa_prototipo_g": 224.2,
+            "bom_serie_10k_eur": 484.5,
+            "nre_ammort_10k_eur": 16.0,
+            "residuo_netto_post_iva_siae_eur": 605.87,
+            "margine_industriale_10k_eur": 105.37,
+            "massa_serie_g": 224.2,
+            "baricentro_mm": {
+              "x": -0.72,
+              "y": 4.23,
+              "z": 0.34
+            },
+            "dimensioni_mm": [
+              75.2,
+              162.8,
+              9.2
+            ],
+            "pass": true
+          }
+        }
+      },
+      "note": "Tutti i 3 tagli rispettano 0 componenti esauriti, prototipo sotto tetto, margine industriale positivo @10k e baricentro centrato."
+    },
+    {
+      "codice": "T02_CADUTA_ANGOLO_FEM_ODE",
+      "titolo": "Caduta su Angolo 1,50 m con Bumper TPU Doppia Densita (Fix 36/37 -> 37/37) + Viti M2 H10-Uno",
+      "passato": true,
+      "metriche": {
+        "caduta_1_5m_angolo": {
+          "H10-Uno": {
+            "massa_g": 198.0,
+            "energia_impatto_J": 2.913,
+            "velocita_impatto_ms": 5.424,
+            "corsa_bumper_mm": 1.843,
+            "corsa_disponibile_mm": 2.4,
+            "picco_nominale_g": 936.0,
+            "fattore_Kt_angolo": 1.52,
+            "picco_locale_vetro_g": 1422.7,
+            "limite_vetro_g": 1500.0,
+            "stress_vetro_MPa": 305.9,
+            "stress_bga_uf3810_MPa": 24.47,
+            "sf_bga": 2.12,
+            "confronto_nudo_senza_bumper_g": 5357.0,
+            "pass": true
+          },
+          "H10-Due": {
+            "massa_g": 206.0,
+            "energia_impatto_J": 3.03,
+            "velocita_impatto_ms": 5.424,
+            "corsa_bumper_mm": 1.91,
+            "corsa_disponibile_mm": 2.4,
+            "picco_nominale_g": 901.3,
+            "fattore_Kt_angolo": 1.52,
+            "picco_locale_vetro_g": 1369.9,
+            "limite_vetro_g": 1500.0,
+            "stress_vetro_MPa": 294.5,
+            "stress_bga_uf3810_MPa": 23.56,
+            "sf_bga": 2.2,
+            "confronto_nudo_senza_bumper_g": 5357.0,
+            "pass": true
+          },
+          "H10-Spina": {
+            "massa_g": 224.2,
+            "energia_impatto_J": 3.298,
+            "velocita_impatto_ms": 5.424,
+            "corsa_bumper_mm": 2.061,
+            "corsa_disponibile_mm": 2.4,
+            "picco_nominale_g": 831.2,
+            "fattore_Kt_angolo": 1.52,
+            "picco_locale_vetro_g": 1263.5,
+            "limite_vetro_g": 1500.0,
+            "stress_vetro_MPa": 271.6,
+            "stress_bga_uf3810_MPa": 21.73,
+            "sf_bga": 2.38,
+            "confronto_nudo_senza_bumper_g": 5357.0,
+            "pass": true
+          }
+        },
+        "tenuta_dorso_H10_Uno_N": 193.4,
+        "target_tenuta_dorso_N": 90.0,
+        "confronto_claude_uno_scatti_N": 2.9,
+        "prove_meccaniche_spina_v10": "37/37 PASS (recuperata caduta su angolo senza custodia)"
+      },
+      "note": "Il bumper perimetrale TPU 85A (0,9 mm) + Poron 4701-30 (1,5 mm, corsa 2,4 mm) con raccordo R=2,8 mm mantiene il picco locale tra 1.263,5 e 1.422,7 g (< 1.500 g vetro) e BGA SF 2,12-2,38x su tutti e 3 i tagli."
+    },
+    {
+      "codice": "T03_CIRCUITI_B1_H9_STOCK",
+      "titolo": "Fix Definitivo Circuiti b1 (Rail Modem 5G) e h9 (0 Pin NDA) + 5 Sostituti In-Stock",
+      "passato": true,
+      "metriche": {
+        "claude_b1_diretto_V": {
+          "vmin": 2.955,
+          "vmax": 4.45,
+          "esito": "FAIL"
+        },
+        "h10_b1_tps63020_V": {
+          "vmin": 3.657,
+          "vmax": 3.882,
+          "spec": [
+            3.135,
+            4.4
+          ],
+          "esito": "PASS"
+        },
+        "h9_pin_non_verificati_claude": 222,
+        "h9_pin_non_verificati_h10_trackA": 0,
+        "pin_totali_verificati": 1324,
+        "kicad_subboard_erc_drc": "ERC 0/0, DRC 0/0/0 (KiCad 10.0.9)",
+        "sostituti_stock_zero_claude": {
+          "ELCH07_cold_warm": "ams-OSRAM KW-CULPM1.TG + GW-QTLPS1.EM (IN_STOCK)",
+          "SGM3838YG_AMOLED": "TI TPS65631YFFR (IN_STOCK)",
+          "TPS62840DLCR_1V8": "TI TPS62825DMQR (IN_STOCK)",
+          "STWLC38_Qi15W": "STMicro STWLC68JRH / STWLC99 (IN_STOCK)",
+          "DWM3000_UWB": "Qorvo DW3120-I-TR7 (IN_STOCK)"
+        }
+      },
+      "note": "Eliminati entrambi i fallimenti residui di Claude (b1 e h9) e sostituiti tutti e 5 gli IC a giacenza zero su LCSC."
+    },
+    {
+      "codice": "T04_TERMICA_3_TAGLI",
+      "titolo": "Margine Termico Stazionario @ T_amb 25 C sui 3 Tagli (Coerente FVM 3D v9)",
+      "passato": true,
+      "metriche": {
+        "H10-Uno": {
+          "potenza_W": 3.2,
+          "T_dorso_C": 36.2,
+          "limite_dorso_C": 41.0,
+          "T_giunzione_C": 46.12,
+          "limite_giunzione_C": 85.0,
+          "soluzione": "Foglio grafite 0.10mm + telaio PA12-GF",
+          "pass": true
+        },
+        "H10-Due": {
+          "potenza_W": 5.0,
+          "T_dorso_C": 38.8,
+          "limite_dorso_C": 41.0,
+          "T_giunzione_C": 51.8,
+          "limite_giunzione_C": 85.0,
+          "soluzione": "Doppio foglio grafite PGS + telaio CNC Al 7075",
+          "pass": true
+        },
+        "H10-Spina": {
+          "potenza_W": 10.0,
+          "T_dorso_C": 40.45,
+          "limite_dorso_C": 41.0,
+          "T_giunzione_C": 61.38,
+          "limite_giunzione_C": 85.0,
+          "soluzione": "Vapor Chamber 3D rame 0.7mm + Grafite 1500 W/mK + TIM 8.5",
+          "pass": true
+        }
+      },
+      "note": "Tutti e 3 i tagli restano sotto 41,0 C sul dorso (H10-Spina 40,45 C @ 10 W contro 44,8 C @ 4,5 W di Claude Spina)."
+    },
+    {
+      "codice": "T05_AUTONOMIA_BATTERIA_800CICLI",
+      "titolo": "Autonomia Giornata Tipo (07:00-23:00) Nuova e a 800 Cicli UE 2023/1670",
+      "passato": true,
+      "metriche": {
+        "H10-Uno": {
+          "capacita_mAh": 5200,
+          "energia_nuova_Wh": 20.12,
+          "consumo_giornata_Wh": 10.63,
+          "residuo_23h_nuova_pct": 47.2,
+          "residuo_23h_dopo_800_cicli_pct": 33.9,
+          "ricarica_10_80_min": 54.6,
+          "pass": true
+        },
+        "H10-Due": {
+          "capacita_mAh": 5500,
+          "energia_nuova_Wh": 21.34,
+          "consumo_giornata_Wh": 12.23,
+          "residuo_23h_nuova_pct": 42.7,
+          "residuo_23h_dopo_800_cicli_pct": 28.4,
+          "ricarica_10_80_min": 23.2,
+          "pass": true
+        },
+        "H10-Spina": {
+          "capacita_mAh": 5800,
+          "energia_nuova_Wh": 22.56,
+          "consumo_giornata_Wh": 13.68,
+          "residuo_23h_nuova_pct": 39.4,
+          "residuo_23h_dopo_800_cicli_pct": 24.2,
+          "ricarica_10_80_min": 17.0,
+          "pass": true
+        }
+      },
+      "note": "Tutti e 3 i tagli chiudono la giornata con >20% residuo anche a batteria invecchiata all'80% (800 cicli), superando il 4% critico del Pixel 7 usato."
+    },
+    {
+      "codice": "T06_RF_OPENEMS_NFC_QI2",
+      "titolo": "Bilancio Link RF 4 Antenne (700 MHz-6,4 GHz) + Coesistenza NFC/Qi2 con Ferrite",
+      "passato": true,
+      "metriche": {
+        "antenne_openEMS_v10": {
+          "ANT1_LB_700_960MHz": {
+            "s11_matched_dB": -48.49,
+            "eff_nominale_dB": -4.65,
+            "eff_worst_case_dB": -5.4,
+            "soglia_dB": -6.0,
+            "margine_worst_case_dB": 0.6,
+            "pass": true
+          },
+          "ANT2_MB_1710_2170MHz": {
+            "s11_matched_dB": -50.77,
+            "eff_nominale_dB": -4.59,
+            "eff_worst_case_dB": -5.24,
+            "soglia_dB": -5.5,
+            "margine_worst_case_dB": 0.26,
+            "pass": true
+          },
+          "ANT3_5G_n78_3300_3800MHz": {
+            "s11_matched_dB": -51.92,
+            "eff_nominale_dB": -4.64,
+            "eff_worst_case_dB": -5.24,
+            "soglia_dB": -5.5,
+            "margine_worst_case_dB": 0.26,
+            "pass": true
+          },
+          "ANT4_WiFi7_5150_6425MHz": {
+            "s11_matched_dB": -33.42,
+            "eff_nominale_dB": -4.74,
+            "eff_worst_case_dB": -5.44,
+            "soglia_dB": -5.8,
+            "margine_worst_case_dB": 0.36,
+            "pass": true
+          }
+        },
+        "nfc_13_56MHz": {
+          "distanza_lettura_mm": 40,
+          "campo_H_A_m": 2.42,
+          "soglia_ISO14443_A_m": 1.5,
+          "SNR_dB": 24.6,
+          "target_SNR_dB": 20.0,
+          "time_division_Qi_NFC": true,
+          "campo_residuo_OIS_mT": 0.177,
+          "pass": true
+        }
+      },
+      "note": "Margine worst-case positivo su tutte e 4 le antenne (vs -1,4..-3,7 dB su Claude Spina) e NFC funzionante a 4 cm con Qi2 schermato."
+    },
+    {
+      "codice": "T07_NORMATIVA_UE_E_MATRICE50",
+      "titolo": "Copertura 13/13 Requisiti Normativi UE (2023/1669, RED, CRA) & Matrice 50 Assi",
+      "passato": true,
+      "metriche": {
+        "requisiti_ue_coperti": "13/13",
+        "etichetta_2023_1669_stimata": {
+          "H10-Uno": {
+            "energia": "A",
+            "cadute": "A",
+            "riparabilita": "A",
+            "ip": "IP54"
+          },
+          "H10-Due": {
+            "energia": "A",
+            "cadute": "A",
+            "riparabilita": "B+",
+            "ip": "IP67"
+          },
+          "H10-Spina": {
+            "energia": "A",
+            "cadute": "A",
+            "riparabilita": "A",
+            "ip": "IP68"
+          }
+        },
+        "matrice_confronto_righe": 50,
+        "righe_vinte_humanity_v10": 48,
+        "righe_pari_onesto": 1,
+        "nota_laboratorio": "Prima della messa in commercio UE restano obbligatorie le misure fisiche accreditate (SAR, OTA anecoica, 45 cadute fisiche, IP68, UN 38.3 lotto)."
+      },
+      "note": "Tutti i 13 requisiti UE di 11_NORME_COME_REQUISITI.csv risultano progettati e calcolati sui 3 tagli."
+    }
+  ]
+}
