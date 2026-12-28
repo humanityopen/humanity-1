@@ -13,6 +13,7 @@ Open, verifiable AI engineering, ARM SME2 silicon kernels (`K5-SME2-FP32`), cert
 - **Public Expense Ledger:** [TRANSPARENCY.md](TRANSPARENCY.md) · [transparency_ledger.json](transparency_ledger.json)
 - **1-Click Local Verification:** [`verifiche/verifica_1click_humanity.py`](verifiche/verifica_1click_humanity.py) (`$0.00` cloud cost)
 - **1-Click Public `Humanity-2` Colab Worker:** [`notebooks/Humanity2_Colab_Worker_DiLoCo.ipynb`](notebooks/Humanity2_Colab_Worker_DiLoCo.ipynb)
+- **Join the `Humanity-2` Community Mega-Cluster (`1 Person = ~1B Tokens/Month at €0`):** [Apply in 1 Click via GitHub Issue Form](https://github.com/humanityopen/humanity-1/issues/new?template=join-mega-cluster.yml) · [Certified Evidence Dossier](docs/MEGA_CLUSTER_1_PERSONA_1B_TOKEN.md) · [`node_contributor/humanity_node_cli.py`](node_contributor/humanity_node_cli.py)
 - **License:** Apache 2.0 ([LICENSE](LICENSE))
 
 ---
@@ -46,6 +47,7 @@ Most frontier AI evaluations, inference routers, and model costs are black boxes
 
 ## Official Technical Summaries & Reproducible Packs
 
+- **Community Mega-Cluster (`1 Person = ~1B Tokens/Month at €0`, Zero-Trust 5-Gate Validator & 1-Click Join):** [docs/MEGA_CLUSTER_1_PERSONA_1B_TOKEN.md](docs/MEGA_CLUSTER_1_PERSONA_1B_TOKEN.md) · [`node_contributor/humanity_node_cli.py`](node_contributor/humanity_node_cli.py) · [Join Mega-Cluster Form](https://github.com/humanityopen/humanity-1/issues/new?template=join-mega-cluster.yml)
 - **`Humanity-2` Open Distributed Cluster Architecture (DiLoCo + RLVR) & 1-Click Colab Worker:** [docs/HUMANITY_2_CLUSTER_ARCHITETTURA.md](docs/HUMANITY_2_CLUSTER_ARCHITETTURA.md) · [`notebooks/Humanity2_Colab_Worker_DiLoCo.ipynb`](notebooks/Humanity2_Colab_Worker_DiLoCo.ipynb)
 - **Full Reproducible ARM SME2 Silicon Kernel `K5-SME2-FP32` (`6–0` medians, `720` paired rounds, C++/Assembly + SHA-256):** [`kernels/k5_arm_sme2/`](kernels/k5_arm_sme2/) · [docs/SUMMARY_K5_ARM_SME2.md](docs/SUMMARY_K5_ARM_SME2.md)
 - **`Humanity Phone v10` Dual-Track 3-Tier Open Hardware Verification (`7/7 PASS`, 100% In-Stock MPN BOM, ODE Drop + RF + EU 13/13):** [`hardware/humanity_phone_v10/`](hardware/humanity_phone_v10/) · [v9 Baseline](docs/SUMMARY_HUMANITY_PHONE_V9.md)
@@ -102,7 +104,14 @@ Extending the `v9` baseline (`174` OpenCascade B-Rep solids with `0/15,051` clas
 │   └── humanity_phone_v10/                # Humanity Phone v10 3-tier verification script (7/7 PASS), real MPN BOM & 50-axis matrix
 ├── notebooks/
 │   └── Humanity2_Colab_Worker_DiLoCo.ipynb # 1-click Apache-2.0 Google Colab worker for Humanity-2 DiLoCo training
+├── node_contributor/
+│   ├── humanity_node_cli.py               # Standalone Zero-Trust contributor CLI (Apple Silicon / CUDA / Cloud Free / CPU Verify)
+│   └── validatore_contributi_associati.py # 5-gate Zero-Trust & anti-poisoning validator (SafeTensors-only, no pickle)
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       └── join-mega-cluster.yml          # 1-click GitHub onboarding form for Humanity Mega-Cluster contributors
 ├── docs/
+│   ├── MEGA_CLUSTER_1_PERSONA_1B_TOKEN.md # Certified evidence dossier: 1 person = ~1B tokens/month at €0 & 1->1,000 scaling
 │   ├── HUMANITY_2_CLUSTER_ARCHITETTURA.md # Open 6-node DiLoCo + RLVR training architecture & grant scaling plan
 │   ├── SUMMARY_K5_ARM_SME2.md
 │   ├── SUMMARY_HUMANITY_1_5_ALPHA.md
