@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local runtime & databases (never commit live user balances or secrets)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+.env
+.env.*
+*.pem
+*.key
+*_secret*
+*_token*
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.prima_*
