@@ -1,0 +1,104 @@
+{
+  "learned_second_start_vs_first_swaps": {
+    "higher_cost": 0,
+    "lost_optima": 0,
+    "lower_cost": 239,
+    "new_optima": 208,
+    "same_cost": 1113
+  },
+  "learned_vs_greedy_two_orders_swaps": {
+    "higher_cost": 45,
+    "lost_optima": 40,
+    "lower_cost": 312,
+    "new_optima": 303,
+    "same_cost": 995
+  },
+  "metrics": {
+    "greedy": {
+      "gap_sum": 71324,
+      "mean_gap": 52.75443786982248,
+      "n": 1352,
+      "optima": 95,
+      "worst_gap": 188
+    },
+    "greedy_best": {
+      "gap_sum": 41735,
+      "mean_gap": 30.869082840236686,
+      "n": 1352,
+      "optima": 194,
+      "worst_gap": 145
+    },
+    "greedy_best_swaps": {
+      "gap_sum": 3680,
+      "mean_gap": 2.7218934911242605,
+      "n": 1352,
+      "optima": 1009,
+      "worst_gap": 53
+    },
+    "greedy_reverse": {
+      "gap_sum": 69968,
+      "mean_gap": 51.751479289940825,
+      "n": 1352,
+      "optima": 101,
+      "worst_gap": 202
+    },
+    "greedy_reverse_swaps": {
+      "gap_sum": 11932,
+      "mean_gap": 8.825443786982248,
+      "n": 1352,
+      "optima": 696,
+      "worst_gap": 82
+    },
+    "greedy_swaps": {
+      "gap_sum": 11980,
+      "mean_gap": 8.86094674556213,
+      "n": 1352,
+      "optima": 679,
+      "worst_gap": 93
+    },
+    "learned": {
+      "gap_sum": 16242,
+      "mean_gap": 12.013313609467456,
+      "n": 1352,
+      "optima": 773,
+      "worst_gap": 139
+    },
+    "learned_best": {
+      "gap_sum": 4559,
+      "mean_gap": 3.372041420118343,
+      "n": 1352,
+      "optima": 1018,
+      "worst_gap": 69
+    },
+    "learned_best_swaps": {
+      "gap_sum": 378,
+      "mean_gap": 0.27958579881656803,
+      "n": 1352,
+      "optima": 1272,
+      "worst_gap": 17
+    },
+    "learned_reverse": {
+      "gap_sum": 17574,
+      "mean_gap": 12.998520710059172,
+      "n": 1352,
+      "optima": 769,
+      "worst_gap": 183
+    },
+    "learned_reverse_swaps": {
+      "gap_sum": 2394,
+      "mean_gap": 1.7707100591715976,
+      "n": 1352,
+      "optima": 1065,
+      "worst_gap": 42
+    },
+    "learned_swaps": {
+      "gap_sum": 2789,
+      "mean_gap": 2.062869822485207,
+      "n": 1352,
+      "optima": 1064,
+      "worst_gap": 51
+    }
+  },
+  "scoring_precision": "float64",
+  "status": "post_hoc_same_public_test"
+}

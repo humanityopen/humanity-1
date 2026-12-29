@@ -1,3 +1,6 @@
+> **Evidence update · 29 December 2026**
+> Archived design study. Do not fabricate from these files. Connectivity checks identified unresolved discrepancies. [Read the review](../../research/notes-2026-12-29/schede/13.md).
+
 # `Humanity Phone v10` — Dual-Track 3-Tier Verified Open Hardware (`7/7 PASS`)
 
 **License:** Apache License 2.0  

@@ -1,3 +1,6 @@
+> **Evidence update · 29 December 2026**
+> Historical measurements on a particular configuration. Use the paired times and replication results when interpreting the old ranking. [Read the review](../../research/notes-2026-12-29/schede/04.md).
+
 # `K5-SME2-FP32` — Reproducible ARMv9 SME2.1 Silicon Kernel Package
 
 **License:** Apache License 2.0  

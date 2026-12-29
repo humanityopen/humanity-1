@@ -1,208 +1,164 @@
 {
-  "schema": "humanityopen.transparency.ledger.v1",
-  "organization": "HumanityAI (humanityopen.ai)",
-  "updated_at": "2026-12-28",
-  "currency_note": "Importi originali in USD con controvalore indicativo EUR a 0,92.",
-  "summary": {
-    "total_documented_usd": 174.2338,
-    "total_documented_eur": 160.30,
-    "ai_compute_only_usd": 14.2738,
-    "site_v6_build_usd": 0.020871,
-    "competitor_api_spend_usd": 0.0,
-    "api_user_markup_pct": 0.0,
-    "vc_funding_eur": 0.0,
-    "donations_balance_eur": 0.0,
-    "fiscal_host": "Open Source Collective",
-    "fiscal_host_url": "https://opencollective.com/humanityai",
-    "media_neural_v3_usd": 0.6788,
-    "cinema_reference_v4_gpu_usd": 5.9545,
-    "cinema_reference_v4_regia_usd": 0.1301,
-    "rsi_adversarial_judge_usd": 0.1838,
-    "site_v7_build_usd": 0.0,
-    "site_v8_2_build_usd": 0.0,
-    "site_v9_1_build_usd": 0.0
-  },
-  "expenses": [
+  "accounts": [
     {
-      "date": "2026-12-27",
-      "category": "domain",
-      "short_it": "Dominio humanityopen.ai (2 anni)",
-      "short_en": "Domain humanityopen.ai (2 years)",
-      "item_it": "Registrazione dominio humanityopen.ai (2 anni, DNSSEC + privacy WHOIS)",
-      "item_en": "Domain registration humanityopen.ai (2 years, DNSSEC + WHOIS privacy)",
-      "provider": "Spaceship",
-      "receipt": "Spaceship order 2026-12-27 (2y .ai)",
-      "amount_usd": 159.96,
-      "amount_eur": 147.16
+      "charged_to_credit": "212.41",
+      "included": "2.00",
+      "inference": "211.37",
+      "provider": "Hugging Face",
+      "purchased": "220.14",
+      "remaining": "7.73",
+      "snapshot": "2026-12-29 18:03",
+      "source": "Billing and invoices",
+      "usage": "214.41",
+      "zero_gpu": "3.04"
     },
     {
-      "date": "2026-12-27",
-      "category": "gpu_training",
-      "short_it": "Vast.ai Boot Test (pod 68370179)",
-      "short_en": "Vast.ai Boot Test (pod 68370179)",
-      "item_it": "Test avvio ambiente GPU NVIDIA A100 80GB per distillazione Humanity-1.5-Alpha (pod 68370179 distrutto, 0 residui)",
-      "item_en": "NVIDIA A100 80GB GPU environment boot test for Humanity-1.5-Alpha distillation (pod 68370179 destroyed, 0 residual)",
+      "assumption": "zero opening balance and no other account movements",
+      "balance_delta_estimate": "43.8227",
       "provider": "Vast.ai",
-      "receipt": "Pod ID 68370179 · distrutto",
-      "amount_usd": 0.0583,
-      "amount_eur": 0.0536
+      "purchased": "50.00",
+      "remaining": "6.1773",
+      "source": "Payment receipts and API balance"
     },
     {
-      "date": "2026-12-27",
-      "category": "gpu_training",
-      "short_it": "Vast.ai Run #1 Diagnostica (68370999)",
-      "short_en": "Vast.ai Diagnostic Run #1 (68370999)",
-      "item_it": "Run #1 Diagnostica Distillazione Humanity-1.5-Alpha (Qwen3-14B LoRA su NVIDIA A100 80GB, pod 68370999 distrutto)",
-      "item_en": "Diagnostic Run #1 Humanity-1.5-Alpha Distillation (Qwen3-14B LoRA on NVIDIA A100 80GB, pod 68370999 destroyed)",
-      "provider": "Vast.ai",
-      "receipt": "Pod ID 68370999 · distrutto",
-      "amount_usd": 2.9426,
-      "amount_eur": 2.7072
+      "balance_delta_estimate": "35.4790",
+      "opening_observed": "40.0955",
+      "origin": "previous balance, no new receipt attributed",
+      "provider": "RunPod",
+      "remaining": "4.6165",
+      "source": "First observed balance and API balance"
     },
     {
-      "date": "2026-12-28",
-      "category": "gpu_training",
-      "short_it": "Vast.ai Run #2 Definitiva (68395689)",
-      "short_en": "Vast.ai Final Run #2 (68395689)",
-      "item_it": "Run #2 Definitiva Humanity-1.5-Alpha (Qwen3-14B LoRA A100 80GB: 50%→92,50% su 120 task, pesi 513,88 MB SHA-256, pod 68395689 distrutto; tot Vast.ai $6,4106)",
-      "item_en": "Final Run #2 Humanity-1.5-Alpha (Qwen3-14B LoRA A100 80GB: 50%→92.50% across 120 tasks, 513.88 MB SHA-256 weights, pod 68395689 destroyed; Vast.ai total $6.4106)",
-      "provider": "Vast.ai",
-      "receipt": "Pod ID 68395689 · 0 pod residui (tot $6,4106)",
-      "amount_usd": 3.4097,
-      "amount_eur": 3.1369
-    },
-    {
-      "date": "2026-12-27",
-      "category": "silicon_research",
-      "short_it": "Ricerca Kernel ARM SME2 K5",
-      "short_en": "ARM SME2 K5 Kernel Research",
-      "item_it": "Ricerca & Sintesi Kernel ARM SME2 K5 FP32 su Apple M5 Max (Humanity 1 su HF PRO)",
-      "item_en": "ARM SME2 K5 FP32 Kernel Research & Synthesis on Apple M5 Max (Humanity 1 on HF PRO)",
-      "provider": "Hugging Face PRO Router",
-      "receipt": "ledger_k5_sme2_hf_pro (Paper #4 cantiere K5)",
-      "amount_usd": 0.4034,
-      "amount_eur": 0.3711
-    },
-    {
-      "date": "2026-12-27",
-      "category": "benchmarks",
-      "short_it": "Scatola Nera AA (v1 + v2, 48 prove)",
-      "short_en": "Black-Box AA Tests (v1 + v2, 48 runs)",
-      "item_it": "Test & Benchmark Scatola Nera Artificial Analysis (v1 + v2, 48 prove reali via POST /v1/chat/completions)",
-      "item_en": "Artificial Analysis Black-Box Tests & Benchmarks (v1 + v2, 48 live runs via POST /v1/chat/completions)",
-      "provider": "Hugging Face PRO Router",
-      "receipt": "sha256:d30777b9f0ca5f60 + 4dfab6471d2a3e93",
-      "amount_usd": 0.3451,
-      "amount_eur": 0.3175
-    },
-    {
-      "date": "2026-12-28",
-      "category": "site_video",
-      "short_it": "Sito (v5+v6 8 lingue) & Video Cinema",
-      "short_en": "Site (v5+v6 8-lang) & Cinema Video",
-      "item_it": "Sviluppo & Generazione Sito v5 ($0,0247) + Video v1/Cinema v2 ($0,1039) + Build v6 8 lingue ($0.0209) via Humanity 1 HF PRO",
-      "item_en": "Site v5 ($0.0247) + Video v1/Cinema v2 ($0.1039) + v6 8-language build ($0.0209) via Humanity 1 HF PRO",
-      "provider": "Hugging Face PRO Router",
-      "receipt": "sha256:f878d61d + bd7c548b + v6:b95049132734",
-      "amount_usd": 0.1495,
-      "amount_eur": 0.1375
-    },
-    {
-      "date": "2026-12-28",
-      "category": "media_neural",
-      "short_it": "Media Neurale v3 (ACE-Step + Wan 2.2)",
-      "short_en": "Neural Media v3 (ACE-Step + Wan 2.2)",
-      "item_it": "Media Neurale v3 (ACE-Step 1.5 + Wan 2.2 su Vast.ai A100 + HF PRO): 5 brani neurali 48 kHz + 7 clip AI cinematografiche (pod 68419246 distrutto, 0 residui)",
-      "item_en": "Neural Media v3 (ACE-Step 1.5 + Wan 2.2 on Vast.ai A100 + HF PRO): 5 neural 48 kHz tracks + 7 AI cinema clips (pod 68419246 destroyed, 0 residual)",
-      "provider": "Vast.ai + HF PRO",
-      "receipt": "Pod ID 68419246 ($0,6721, 0 residui) + HF PRO ($0,0067)",
-      "amount_usd": 0.6788,
-      "amount_eur": 0.6245
-    },
-    {
-      "date": "2026-12-28",
-      "category": "cinema_v4_gpu",
-      "short_it": "Film Cinema Estremo Reference-Grade v4 (H100)",
-      "short_en": "Reference-Grade Cinema Film v4 (H100)",
-      "item_it": "Film Cinema Estremo Reference-Grade v4 (1× H100 NVL 94GB Vast.ai, 83,55 min, FLUX.1-dev + Wan 2.2 27B MoE + YuE2 + Demucs · 0 pod residui)",
-      "item_en": "Reference-Grade Cinema Film v4 (1× H100 NVL 94GB Vast.ai, 83.55 min, FLUX.1-dev + Wan 2.2 27B MoE + YuE2 + Demucs · 0 residual pods)",
-      "provider": "Vast.ai",
-      "receipt": "Pod ID 68431042 · distrutto, 0 pod residui",
-      "amount_usd": 5.9545,
-      "amount_eur": 5.4781
-    },
-    {
-      "date": "2026-12-28",
-      "category": "cinema_v4_regia",
-      "short_it": "Regia Cinema v4 su Humanity 1",
-      "short_en": "Cinema v4 Direction on Humanity 1",
-      "item_it": "Regia Cinema v4 su Humanity 1 (storyboard, prompt fotografici e direzione musicale via HF PRO)",
-      "item_en": "Cinema v4 Direction on Humanity 1 (storyboard, photography prompts, and musical direction via HF PRO)",
-      "provider": "Hugging Face PRO Router",
-      "receipt": "regia_reference_v4_h1 (HF PRO)",
-      "amount_usd": 0.1301,
-      "amount_eur": 0.1197
-    },
-    {
-      "date": "2026-12-28",
-      "category": "rsi_audit",
-      "short_it": "Cicli Ricorsivi & Giudice Visivo Avversariale",
-      "short_en": "Recursive Cycles & Adversarial Visual Judge",
-      "item_it": "Cicli Ricorsivi & Giudice Visivo Avversariale Non-Saturabile su Humanity 1 (HF PRO, Sessioni #1–#3 + 4 run A/B cieche)",
-      "item_en": "Recursive Cycles & Non-Saturating Adversarial Visual Judge on Humanity 1 (HF PRO, Sessions #1–#3 + 4 blind A/B runs)",
-      "provider": "Hugging Face PRO Router",
-      "receipt": "valutazioni_avversariali_v2 (Sessioni #1–#3 + 4 A/B)",
-      "amount_usd": 0.1838,
-      "amount_eur": 0.1691
-    },
-    {
-      "date": "2026-12-27",
-      "category": "audit",
-      "short_it": "Audit Switch-Off & Test A/B reali",
-      "short_en": "Switch-Off Audit & Live A/B Tests",
-      "item_it": "Audit Switch-Off 1:1 & Test A/B su casi d'uso reali",
-      "item_en": "1:1 Switch-Off Audit & Live Real-World A/B Tests",
-      "provider": "Hugging Face PRO Router",
-      "receipt": "sha256:4c72888205b05194 + 8fe0bfb26afe8ce1",
-      "amount_usd": 0.018,
-      "amount_eur": 0.0166
-    },
-    {
-      "date": "2026-12-28",
-      "category": "competitor_api",
-      "short_it": "API Competitor (OpenAI/Anthropic/Google)",
-      "short_en": "Competitor APIs (OpenAI/Anthropic/Google)",
-      "item_it": "Spesa su API Competitor chiuse (OpenAI / Anthropic / Google) per generazione, traduzioni o benchmark",
-      "item_en": "Spend on closed Competitor APIs (OpenAI / Anthropic / Google) for generation, translations, or benchmarks",
-      "provider": "Nessuno (0 chiamate)",
-      "receipt": "Audit manifest 0 chiamate esterne",
-      "amount_usd": 0.0,
-      "amount_eur": 0.0
-    },
-    {
-      "date": "2026-12-28",
-      "category": "infrastructure",
-      "short_it": "Infrastruttura Cloudflare Edge",
-      "short_en": "Cloudflare Edge Infrastructure",
-      "item_it": "DNS, Cloudflare Pages, Email Routing (5 caselle @humanityopen.ai), WAF, DDoS, Analytics",
-      "item_en": "DNS, Cloudflare Pages, Email Routing (5 @humanityopen.ai addresses), WAF, DDoS, Analytics",
-      "provider": "Cloudflare (Free Tier)",
-      "receipt": "Zona DNS Active · 0 €/anno",
-      "amount_usd": 0.0,
-      "amount_eur": 0.0
-    },
-    {
-      "date": "2026-12-28",
-      "category": "local_compute",
-      "short_it": "Calcolo Locale (M5 Max · 24/7)",
-      "short_en": "Local Compute (M5 Max · 24/7)",
-      "item_it": "Demoni 24/7, verifica 1-click 14 paper (877/877 PASS), Sentinella CVE, Blender Cycles Metal (hardware di proprietà del fondatore)",
-      "item_en": "24/7 daemons, 1-click 14-paper verification (877/877 PASS), CVE Sentinel, Blender Cycles Metal (founder-owned hardware)",
-      "provider": "Hardware Locale del Fondatore",
-      "receipt": "€0,00 cloud (energia e hardware a carico fondatore)",
-      "amount_usd": 0.0,
-      "amount_eur": 0.0
+      "included": "30.00",
+      "pending": "0.35",
+      "provider": "Modal",
+      "snapshot": "2026-12-29 18:07",
+      "source": "Usage and Billing",
+      "usage": "30.35"
     }
   ],
-  "donations": []
+  "basis": "documented_receipts_and_separate_account_snapshots",
+  "caveats": [
+    "Not an audited financial statement. Account usage is not fully attributable to individual experiments.",
+    "Do not add usage to credit purchases. Electricity, depreciation, conversion fees, taxes not on receipts and earlier payments are outside the measured perimeter.",
+    "Ad serving is disabled. Documented revenue only. No automated traffic is valued as human exposure."
+  ],
+  "currency": "USD",
+  "net_by_date": {
+    "2026-12-24": "0.00",
+    "2026-12-26": "202.00",
+    "2026-12-27": "220.07",
+    "2026-12-28": "4.00",
+    "2026-12-29": "10.03"
+  },
+  "observations": {
+    "analytics": {
+      "metric": "consented_visits",
+      "reason": "No consistent opt-in measurement in the observed period.",
+      "result": null
+    },
+    "cloudflare": {
+      "gptbot_user_agent": 299500,
+      "last_hours": 24,
+      "metric": "pageviews_approx",
+      "observed_cet": "2026-12-29 17:32",
+      "total": 301830,
+      "verified_humans": null
+    },
+    "search_console": {
+      "clicks": 0,
+      "date": "2026-12-27",
+      "impressions": 0,
+      "metric": "search_clicks"
+    }
+  },
+  "period_start": "2026-12-24",
+  "receipts": [
+    {
+      "amount_usd": "0.50",
+      "category": "addebito",
+      "date": "2026-12-24",
+      "provider": "Modal"
+    },
+    {
+      "amount_usd": "-0.50",
+      "category": "rimborso",
+      "date": "2026-12-24",
+      "provider": "Modal"
+    },
+    {
+      "amount_usd": "25.00",
+      "category": "ricarica",
+      "date": "2026-12-26",
+      "provider": "Vast.ai"
+    },
+    {
+      "amount_usd": "2.00",
+      "category": "abbonamento",
+      "date": "2026-12-26",
+      "provider": "Hugging Face"
+    },
+    {
+      "amount_usd": "50.00",
+      "category": "ricarica",
+      "date": "2026-12-26",
+      "provider": "Hugging Face"
+    },
+    {
+      "amount_usd": "25.00",
+      "category": "ricarica",
+      "date": "2026-12-26",
+      "provider": "Vast.ai"
+    },
+    {
+      "amount_usd": "100.00",
+      "category": "ricarica",
+      "date": "2026-12-26",
+      "provider": "Hugging Face"
+    },
+    {
+      "amount_usd": "50.00",
+      "category": "ricarica",
+      "date": "2026-12-27",
+      "provider": "Hugging Face"
+    },
+    {
+      "amount_usd": "10.11",
+      "category": "ricarica",
+      "date": "2026-12-27",
+      "provider": "Hugging Face"
+    },
+    {
+      "amount_usd": "159.96",
+      "category": "dominio",
+      "date": "2026-12-27",
+      "provider": "Spaceship"
+    },
+    {
+      "amount_usd": "4.00",
+      "category": "abbonamento",
+      "date": "2026-12-28",
+      "provider": "GitHub"
+    },
+    {
+      "amount_usd": "10.03",
+      "category": "ricarica",
+      "date": "2026-12-29",
+      "provider": "Hugging Face"
+    }
+  ],
+  "timezone": "Europe/Rome",
+  "totals": {
+    "documented_revenue": "0.00",
+    "domain": "159.96",
+    "domain_months": 24,
+    "gross": "436.60",
+    "monthly_domain_cost": "6.67",
+    "net": "436.10",
+    "purchased_credits": "270.14",
+    "refunds": "-0.50",
+    "subscriptions": "6.00"
+  },
+  "updated_at": "2026-12-29",
+  "version": "13.0"
 }

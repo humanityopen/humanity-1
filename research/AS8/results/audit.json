@@ -1,0 +1,166 @@
+{
+  "accepted_swaps": {
+    "greedy": 2468,
+    "learned": 640,
+    "regret": 585
+  },
+  "adjacent_training_seed": 1024,
+  "canonical_matches": {
+    "greedy": 90,
+    "greedy_swaps": 649,
+    "learned": 747,
+    "learned_swaps": 1025,
+    "regret": 628,
+    "regret_swaps": 844
+  },
+  "distinct_matrices": 5608,
+  "equal_stored_predictions": 1352,
+  "experiment": "HumanityAI-AS8-01",
+  "family_gap_learned_swaps_vs_greedy_swaps": {
+    "higher_cost": 0,
+    "lower_cost": 52,
+    "same_cost": 0
+  },
+  "metrics": {
+    "greedy": {
+      "gap_sum": 71324,
+      "mean_gap": 52.75443786982248,
+      "n": 1352,
+      "optima": 95,
+      "worst_gap": 188
+    },
+    "greedy_swaps": {
+      "gap_sum": 11980,
+      "mean_gap": 8.86094674556213,
+      "n": 1352,
+      "optima": 679,
+      "worst_gap": 93
+    },
+    "learned": {
+      "gap_sum": 16242,
+      "mean_gap": 12.013313609467456,
+      "n": 1352,
+      "optima": 773,
+      "worst_gap": 139
+    },
+    "learned_swaps": {
+      "gap_sum": 2789,
+      "mean_gap": 2.062869822485207,
+      "n": 1352,
+      "optima": 1064,
+      "worst_gap": 51
+    },
+    "regret": {
+      "gap_sum": 14117,
+      "mean_gap": 10.441568047337277,
+      "n": 1352,
+      "optima": 646,
+      "worst_gap": 88
+    },
+    "regret_swaps": {
+      "gap_sum": 5617,
+      "mean_gap": 4.154585798816568,
+      "n": 1352,
+      "optima": 870,
+      "worst_gap": 53
+    }
+  },
+  "nearest_seed_optima": 0,
+  "overlap_families": 0,
+  "paired": {
+    "learned_swaps_vs_greedy_swaps": {
+      "higher_cost": 105,
+      "lost_optima": 79,
+      "lower_cost": 540,
+      "new_optima": 464,
+      "same_cost": 707
+    },
+    "learned_swaps_vs_regret_swaps": {
+      "higher_cost": 168,
+      "lost_optima": 125,
+      "lower_cost": 370,
+      "new_optima": 319,
+      "same_cost": 814
+    },
+    "learned_vs_greedy": {
+      "higher_cost": 153,
+      "lost_optima": 27,
+      "lower_cost": 1091,
+      "new_optima": 705,
+      "same_cost": 108
+    },
+    "learned_vs_greedy_swaps": {
+      "higher_cost": 446,
+      "lost_optima": 238,
+      "lower_cost": 415,
+      "new_optima": 332,
+      "same_cost": 491
+    }
+  },
+  "test": {
+    "count": 1352,
+    "families": 52,
+    "family_sizes": {
+      "4": 1,
+      "7": 2,
+      "8": 2,
+      "9": 1,
+      "10": 2,
+      "13": 1,
+      "14": 1,
+      "16": 2,
+      "17": 1,
+      "19": 1,
+      "23": 1,
+      "30": 6,
+      "31": 1,
+      "32": 30
+    },
+    "minimum_sum": 176017,
+    "multiple_optima": 84,
+    "multiplicities": {
+      "1": 1268,
+      "2": 82,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "train": {
+    "count": 4256,
+    "families": 174,
+    "family_sizes": {
+      "4": 9,
+      "5": 6,
+      "6": 4,
+      "7": 4,
+      "8": 1,
+      "9": 5,
+      "10": 7,
+      "11": 5,
+      "12": 4,
+      "13": 2,
+      "15": 2,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "24": 2,
+      "25": 2,
+      "27": 1,
+      "28": 3,
+      "29": 3,
+      "30": 9,
+      "32": 100
+    },
+    "minimum_sum": 551943,
+    "multiple_optima": 272,
+    "multiplicities": {
+      "1": 3984,
+      "2": 259,
+      "3": 9,
+      "4": 4
+    }
+  },
+  "weight_parameters": 37681
+}

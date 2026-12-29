@@ -1,84 +1,28 @@
-name: "Unisciti al Mega-Cluster Humanity (1 Persona = 1B Token/Mese a €0)"
-description: "Collega la tua singola GPU, Apple Silicon, quota gratuita (Kaggle/Colab/Modal/ZeroGPU) o CPU di verifica al Mega-Cluster distribuito DiLoCo di Humanity-2."
-title: "[Mega-Cluster] Adesione nodo "
-labels: ["mega-cluster", "community-node"]
+name: "Replicate a HumanityAI result"
+description: "Share a repeatable result, a negative control or a proposed correction."
+title: "[Replication] "
 body:
   - type: markdown
     attributes:
       value: |
-        ### Benvenuto nel Mega-Cluster Comunitario `Humanity-2` (Apache-2.0, €0)
-        Grazie per voler donare calcolo o verifica al cluster aperto di **HumanityAI**.
-
-        - **Zero-Trust:** non riceverai né dovrai condividere credenziali private.
-        - **Solo dataset pubblico Apache-2.0** e contributi in formato puro **`.safetensors`** (file pickle `.pt/.bin/.pkl` vietati).
-        - **Guida e client:** [`node_contributor/humanity_node_cli.py`](../../blob/main/node_contributor/humanity_node_cli.py) · [Dossier Evidenze 1 Persona = 1B Token/Mese](../../blob/main/docs/MEGA_CLUSTER_1_PERSONA_1B_TOKEN.md)
-
+        This issue is public. Do not share participant names, private data, invite links, credentials, billing records or access details. Joining the cluster does not require opening an issue.
   - type: input
-    id: handle
+    id: revision
     attributes:
-      label: "Handle pubblico / Nome contributore"
-      description: "Nome o handle GitHub/Hugging Face con cui vuoi comparire nel registro pubblico dei contributori."
-      placeholder: "es. @tuo_handle"
+      label: "Public study, version, DOI or commit"
     validations:
       required: true
-
-  - type: dropdown
-    id: hardware
-    attributes:
-      label: "Tipo di hardware principale"
-      description: "Seleziona la piattaforma che intendi collegare."
-      options:
-        - "Apple Silicon — >= 48 GB RAM (Humanity-2-Max 30B-A3B / 8B MLX)"
-        - "Apple Silicon — 16–32 GB RAM (Humanity-2-8B MLX)"
-        - "Apple Silicon — < 16 GB RAM (Humanity-2-Mini-4B MLX)"
-        - "NVIDIA CUDA — 48–80 GB VRAM (Humanity-2-Max 30B-A3B)"
-        - "NVIDIA CUDA — 16–24 GB VRAM (Humanity-2-8B QLoRA/DoRA)"
-        - "NVIDIA CUDA — 8–12 GB VRAM (Humanity-2-Mini-4B QLoRA/DoRA)"
-        - "Solo Cloud Gratis (Kaggle 2xT4 / Google Colab / Modal $30 / HF ZeroGPU)"
-        - "Solo CPU / Low-VRAM (Fabbrica Verifica: AST, pytest, SymPy, IFBench, 13-gram)"
-    validations:
-      required: true
-
-  - type: input
-    id: vram_ram
-    attributes:
-      label: "RAM unificata o VRAM GPU (GB)"
-      placeholder: "es. 24 GB"
-    validations:
-      required: true
-
-  - type: input
-    id: ore_settimanali
-    attributes:
-      label: "Ore settimanali stimate (es. finestra notturna)"
-      placeholder: "es. 25 h/settimana (01:00–06:30)"
-    validations:
-      required: true
-
-  - type: checkboxes
-    id: piattaforme_gratuite
-    attributes:
-      label: "Quote cloud gratuite che puoi attivare (€0)"
-      description: "Seleziona tutte le piattaforme gratuite che intendi affiancare."
-      options:
-        - label: "Kaggle GPU Gratis (2xT4 / P100 — 30h/settimana)"
-        - label: "Google Colab Gratis (T4 / L4 — Notebook 1-Click Apache-2.0)"
-        - label: "Modal Serverless Gratis ($30/mese crediti inclusi — L40S / A100)"
-        - label: "Hugging Face ZeroGPU (H200 burst gratuito)"
-
   - type: textarea
-    id: note
+    id: experiment
     attributes:
-      label: "Note tecniche, fuso orario o link al tuo profilo Hugging Face"
-      description: "Non inserire password, chiavi API, token o dati sensibili in questa issue pubblica."
-      placeholder: "Es. Fuso CET, disponibile via HF Pull Request su HumanityOpen."
-
-  - type: checkboxes
-    id: consenso_zero_trust
+      label: "Procedure and expected result"
+      description: "Use only examples you are authorized to share."
+    validations:
+      required: true
+  - type: textarea
+    id: result
     attributes:
-      label: "Conferma Protocollo Zero-Trust & Apache-2.0"
-      options:
-        - label: "Confermo che contribuirò solo su dataset pubblico Apache-2.0 con adapter puri .safetensors (no pickle) e che i miei contributi passeranno i 5 cancelli automatici anti-avvelenamento."
-          required: true
-        - label: "Confermo di NON aver inserito alcuna chiave privata, password o dato personale riservato in questa issue."
-          required: true
+      label: "Observed outcome and limits"
+      description: "Include failed attempts and any differences from the original setup."
+    validations:
+      required: true

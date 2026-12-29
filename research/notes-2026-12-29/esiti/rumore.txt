@@ -1,0 +1,14 @@
+20261228  rampa=3600  eventi=0  allarmi=244
+20261228  rampa=1800  eventi=0  allarmi=195
+20261228  beta=  0  segnali=(51, 51, 54)  eventi=0  AUROC=0.650098  discordanti=((32, 35), (31, 34))
+20261228  beta=0.5  segnali=(606, 256, 253)  eventi=0  AUROC=0.511425  discordanti=((385, 32), (154, 151))
+20261228  beta=  1  segnali=(947, 520, 189)  eventi=0  AUROC=0.600475  discordanti=((760, 2), (399, 68))
+20261228  beta=1.5  segnali=(956, 615, 113)  eventi=0  AUROC=0.717884  discordanti=((844, 1), (527, 25))
+20261228  beta=  2  segnali=(959, 710, 64)  eventi=0  AUROC=0.794359  discordanti=((895, 0), (655, 9))
+20261229  rampa=3600  eventi=0  allarmi=235
+20261229  rampa=1800  eventi=0  allarmi=210
+20261229  beta=  0  segnali=(60, 63, 52)  eventi=0  AUROC=0.677033  discordanti=((35, 27), (40, 29))
+20261229  beta=0.5  segnali=(639, 258, 269)  eventi=0  AUROC=0.511168  discordanti=((384, 14), (127, 138))
+20261229  beta=  1  segnali=(953, 546, 237)  eventi=0  AUROC=0.569257  discordanti=((716, 0), (391, 82))
+20261229  beta=1.5  segnali=(977, 655, 128)  eventi=0  AUROC=0.702924  discordanti=((851, 2), (554, 27))
+20261229  beta=  2  segnali=(970, 729, 80)  eventi=0  AUROC=0.767064  discordanti=((891, 1), (655, 6))

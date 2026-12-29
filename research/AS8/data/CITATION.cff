@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite HumanityAI, the work title, version and license. / Cita HumanityAI, titolo, versione e licenza."
+title: "HumanityAI AS8-01 · Exact 8 × 8 assignment data"
+type: dataset
+version: "1.0.0"
+authors:
+  - name: HumanityAI
+    email: info@humanityopen.ai
+license:
+  - CC-BY-4.0
+keywords:
+  - linear assignment
+  - synthetic data
+  - combinatorial optimization
+  - reproducibility

@@ -1,0 +1,18 @@
+00  p=0.9852544   chiamate attese=1.64008
+01  63/112   F1 macro=0.520617   call=2/28
+02  file con filtro comune=298/308
+03  masse da raggio=47.3495%   variazione della scala=-18.105%
+04  turni vinti da K6 contro C8=51.1806%
+05  scarto relativo=7.6596%   rettifica interna=3.4573 eV
+06  pressione centrale adimensionale=0.261203874964   4 risoluzioni
+07  copertura=47.9167%   p appaiato=0.3750
+08  interno=76.9062187812   sensibilità=76.6332302755
+08  risparmio ipotetico contro corsa singola=62.8070%
+09  q sotto 0.05=7/8   concentrazione top 3=90.625%
+10  270 voci. Nessuna valutazione di merito.
+11  esiti con controllo documentato=125   lavori coperti=119
+12  p storico=0.0000033190   denominatori omogenei=0.05912442
+12  5 contro 0 nelle discordanti, p=0.06250
+13  coppie fra 178 solidi=15753
+13v11  avvisi=330   conflitti di rete=180
+K   deriva lineare=6.091487 Myr   R²=0.977038   controllo esponenziale=5.000000 Myr

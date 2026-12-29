@@ -1,0 +1,44 @@
+{
+  "choices_equal_to_archive_f32": 1352,
+  "choices_equal_to_archive_f64": 1352,
+  "metrics": {
+    "reverse": {
+      "gap_sum": 17574,
+      "mean_gap": 12.998520710059172,
+      "n": 1352,
+      "optima": 769,
+      "worst_gap": 183
+    },
+    "reverse_swaps": {
+      "gap_sum": 2394,
+      "mean_gap": 1.7707100591715976,
+      "n": 1352,
+      "optima": 1065,
+      "worst_gap": 42
+    },
+    "stored": {
+      "gap_sum": 16242,
+      "mean_gap": 12.013313609467456,
+      "n": 1352,
+      "optima": 773,
+      "worst_gap": 139
+    },
+    "stored_swaps": {
+      "gap_sum": 2789,
+      "mean_gap": 2.062869822485207,
+      "n": 1352,
+      "optima": 1064,
+      "worst_gap": 51
+    }
+  },
+  "reverse_order_f32_vs_f64": 1352,
+  "reverse_order_same_permutation_f64": 506,
+  "reverse_vs_stored_after_swaps": {
+    "higher_cost": 228,
+    "lost_optima": 207,
+    "lower_cost": 239,
+    "new_optima": 208,
+    "same_cost": 885
+  },
+  "rows": 1352
+}

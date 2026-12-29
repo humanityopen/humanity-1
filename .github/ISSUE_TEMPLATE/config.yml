@@ -1,11 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: "Dossier Evidenze: 1 Persona = 1 Miliardo di Token/Mese (€0)"
-    url: https://github.com/humanityopen/humanity-1/blob/main/docs/MEGA_CLUSTER_1_PERSONA_1B_TOKEN.md
-    about: "Leggi i numeri reali misurati, la tabella scala 1 -> 1.000 associati e i 5 cancelli Zero-Trust."
-  - name: "Avvia Subito il Worker Colab 1-Click (Apache-2.0)"
-    url: https://colab.research.google.com/github/humanityopen/humanity-1/blob/main/notebooks/Humanity2_Colab_Worker_DiLoCo.ipynb
-    about: "Esegui un worker Humanity-2 DiLoCo su Google Colab gratis senza credenziali private."
-  - name: "Segnalazione Sicurezza (Private Disclosure)"
+  - name: "Compute contributions"
+    url: https://humanityopen.ai/en/cluster/guida/
+    about: "Choose an eligible device and review permissions before contributing."
+  - name: "Private security reports"
     url: https://github.com/humanityopen/humanity-1/blob/main/SECURITY.md
-    about: "Per vulnerabilita di sicurezza scrivi a security@humanityopen.ai invece di aprire una issue pubblica."
+    about: "Do not include sensitive reports in a public issue."

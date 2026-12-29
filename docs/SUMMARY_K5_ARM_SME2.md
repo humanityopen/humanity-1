@@ -1,17 +1,7 @@
-# Summary: ARM SME2 Silicon Kernel `K5-SME2-FP32` (Apple M5 Max)
+# ARM SME2 · Scope of the results
 
-- **Reference:** Paper #4 & Technical Monograph (`https://humanityopen.ai/news/k5-arm-sme2-vs-astra/`)
-- **Hardware Target:** Apple M5 Max (`ARMv9` SME2.1 + NEON, pure FP32, zero GPU, zero external BLAS libraries)
-- **Independent Cross-Replication:** Conducted independently by Codex/Astra across 4 new measurement series (`120` paired rounds per case, `720` total paired rounds).
+**HumanityAI · 29 December 2026**
 
-## Verified Measurements
-- **Aggregate Medians:** **`6–0` win** over both Codex baseline `CX` (`-1.62%` to `-3.82%` latency reduction) and prior HumanityAI `K4`.
-- **Paired Round Wins:** **`438 / 720`** against `CX` (`516 / 720` against `K4`).
-- **Pipeline Stage Breakdown (5 / 5 stages faster):**
-  - `pack_a`: `+13.05%`
-  - `pack_w`: `+28.87%`
-  - `GEMM` (`fmopa` ZA tiles): `+2.87%`
-  - `Softmax` (NEON 0-spill Chebyshev): `+12.41%`
-  - `P × V` (SME2 8-unroll): `+18.99%`
-- **Numerical Accuracy:** **`0` bit-level differences** across all 6 official protocol cases (`max error vs FP64 <= 1.293e-6`).
-- **Honest Edge-Case Disclosure (Target for K6):** An exhaustive sweep across all `1,118,568,450` FP32 inputs in `[-86, 0]` of the NEON exponential helper surfaced `23` isolated `1-ULP` rounding differences due to FMA contraction (`2.91e-11` frequency). All 23 cases are documented openly as the active target for `K6`.
+Some measured output arrays match bit for bit. Wall-clock rankings were sensitive to workload. In the first K6 comparison, four of six medians favored K6 while only 737 of 1,440 individual paired times did. In two further samples together, three of six medians favored K6. Publish both denominators, timing conditions and numerical tolerances.
+
+[Current evidence and limits](../research/notes-2026-12-29/schede/04.md) · [Earlier document, superseded](https://github.com/humanityopen/humanity-1/blob/acb3e5663132ae5506a596980779f8e5b250915d/docs/SUMMARY_K5_ARM_SME2.md) · [Research archive](../research/notes-2026-12-29/README.en.md)

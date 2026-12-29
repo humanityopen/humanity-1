@@ -1,0 +1,175 @@
+{
+  "comparisons": {
+    "greedy_best_swaps_vs_greedy_swaps": {
+      "higher_cost": 0,
+      "lost_optima": 0,
+      "lower_cost": 435,
+      "new_optima": 321,
+      "same_cost": 917
+    },
+    "learned_best_swaps_vs_exact": {
+      "higher_cost": 83,
+      "lost_optima": 83,
+      "lower_cost": 0,
+      "new_optima": 0,
+      "same_cost": 1269
+    },
+    "learned_best_swaps_vs_greedy_best_swaps": {
+      "higher_cost": 46,
+      "lost_optima": 40,
+      "lower_cost": 280,
+      "new_optima": 272,
+      "same_cost": 1026
+    },
+    "learned_best_swaps_vs_learned_swaps": {
+      "higher_cost": 0,
+      "lost_optima": 0,
+      "lower_cost": 222,
+      "new_optima": 205,
+      "same_cost": 1130
+    },
+    "learned_swaps_vs_greedy_swaps": {
+      "higher_cost": 123,
+      "lost_optima": 92,
+      "lower_cost": 500,
+      "new_optima": 440,
+      "same_cost": 729
+    },
+    "learned_vs_greedy": {
+      "higher_cost": 135,
+      "lost_optima": 30,
+      "lower_cost": 1099,
+      "new_optima": 727,
+      "same_cost": 118
+    }
+  },
+  "enumerated_permutations": 54512640,
+  "experiment": "AS8-02",
+  "hashes": {
+    "cells_sha256": "684b56cdcee33c97715cbac7d5e8595fea1ce839ad54bbd657e4831ce458c434",
+    "labels_sha256": "bb073d544fa3a5fb74c66ec9ce66e975d94bff109d546ab897e2d1a3d16cb34f",
+    "predictions_sha256": "1cb27031dd7ae3ae678f0bbc4e957834a1a4a91c222b37405b1ef23ff8fab564",
+    "protocol_sha256": "c7343a53cd617da322400d36779e0a51aa66b15a3a3d4c476d240d4897fe2d19"
+  },
+  "metrics": {
+    "exact": {
+      "canonical": 1352,
+      "gap_sum": 0,
+      "mean_gap": 0.0,
+      "optimum": 1352,
+      "rows": 1352,
+      "worst_gap": 0
+    },
+    "greedy": {
+      "canonical": 96,
+      "gap_sum": 70464,
+      "mean_gap": 52.11834319526627,
+      "optimum": 101,
+      "rows": 1352,
+      "worst_gap": 178
+    },
+    "greedy_best": {
+      "canonical": 196,
+      "gap_sum": 41695,
+      "mean_gap": 30.839497041420117,
+      "optimum": 204,
+      "rows": 1352,
+      "worst_gap": 173
+    },
+    "greedy_best_swaps": {
+      "canonical": 1008,
+      "gap_sum": 3349,
+      "mean_gap": 2.4770710059171597,
+      "optimum": 1037,
+      "rows": 1352,
+      "worst_gap": 44
+    },
+    "greedy_reverse": {
+      "canonical": 103,
+      "gap_sum": 71850,
+      "mean_gap": 53.14349112426036,
+      "optimum": 106,
+      "rows": 1352,
+      "worst_gap": 207
+    },
+    "greedy_reverse_swaps": {
+      "canonical": 684,
+      "gap_sum": 12030,
+      "mean_gap": 8.89792899408284,
+      "optimum": 712,
+      "rows": 1352,
+      "worst_gap": 71
+    },
+    "greedy_swaps": {
+      "canonical": 690,
+      "gap_sum": 10683,
+      "mean_gap": 7.9016272189349115,
+      "optimum": 716,
+      "rows": 1352,
+      "worst_gap": 84
+    },
+    "learned": {
+      "canonical": 778,
+      "gap_sum": 14444,
+      "mean_gap": 10.683431952662723,
+      "optimum": 798,
+      "rows": 1352,
+      "worst_gap": 138
+    },
+    "learned_best": {
+      "canonical": 1012,
+      "gap_sum": 4341,
+      "mean_gap": 3.2107988165680474,
+      "optimum": 1034,
+      "rows": 1352,
+      "worst_gap": 79
+    },
+    "learned_best_swaps": {
+      "canonical": 1247,
+      "gap_sum": 383,
+      "mean_gap": 0.28328402366863903,
+      "optimum": 1269,
+      "rows": 1352,
+      "worst_gap": 30
+    },
+    "learned_reverse": {
+      "canonical": 763,
+      "gap_sum": 15958,
+      "mean_gap": 11.803254437869823,
+      "optimum": 783,
+      "rows": 1352,
+      "worst_gap": 131
+    },
+    "learned_reverse_swaps": {
+      "canonical": 1030,
+      "gap_sum": 2741,
+      "mean_gap": 2.0273668639053253,
+      "optimum": 1060,
+      "rows": 1352,
+      "worst_gap": 51
+    },
+    "learned_swaps": {
+      "canonical": 1030,
+      "gap_sum": 2481,
+      "mean_gap": 1.8350591715976332,
+      "optimum": 1064,
+      "rows": 1352,
+      "worst_gap": 56
+    }
+  },
+  "minimum_sum": 173676,
+  "multiplicities": {
+    "1": 1278,
+    "2": 71,
+    "3": 3
+  },
+  "sampling": {
+    "accepted": 1352,
+    "examined": 1352,
+    "old_matrix_overlap": 0,
+    "old_seed_overlap": 0,
+    "skipped_matrix": 0,
+    "skipped_seed": 0
+  },
+  "scope": "local_new_seeds_same_generator"
+}
