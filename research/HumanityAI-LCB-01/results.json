@@ -1,0 +1,195 @@
+{
+  "by_task": {
+    "abc392_f": {
+      "diagnostics": {
+        "excluded_nonpermutations": 2,
+        "invalid_positions": 5
+      },
+      "overlap": {
+        "distinct_inputs": 38,
+        "distinct_private_only": 36,
+        "duplicate_groups": 3,
+        "duplicate_groups_with_different_reference_tokens": 0,
+        "excluded_inputs_in_duplicate_groups": 0,
+        "mixed_pairs": 2,
+        "occurrences_in_duplicate_groups": 7,
+        "private_copies_of_public": 2,
+        "private_only_pairs": 0,
+        "private_only_triplets": 1,
+        "surplus_within_remaining_private": 2,
+        "valid_multiple_private_only": 0,
+        "valid_private_only": 34,
+        "wrong_references_in_duplicate_groups": 0
+      },
+      "private": {
+        "out_of_domain": 2,
+        "rows": 40,
+        "valid": 38,
+        "valid_alternative_witness": 0,
+        "valid_multiple": 0,
+        "wrong_in_domain": 0
+      },
+      "public": {
+        "out_of_domain": 0,
+        "rows": 2,
+        "valid": 2,
+        "valid_alternative_witness": 0,
+        "valid_multiple": 0,
+        "wrong_in_domain": 0
+      }
+    },
+    "abc396_e": {
+      "diagnostics": {
+        "invalid_weights": 19171,
+        "multiple_under_extended_bound": 6,
+        "valid_under_extended_bound": 12
+      },
+      "overlap": {
+        "distinct_inputs": 41,
+        "distinct_private_only": 38,
+        "duplicate_groups": 2,
+        "duplicate_groups_with_different_reference_tokens": 0,
+        "excluded_inputs_in_duplicate_groups": 0,
+        "mixed_pairs": 0,
+        "occurrences_in_duplicate_groups": 4,
+        "private_copies_of_public": 0,
+        "private_only_pairs": 2,
+        "private_only_triplets": 0,
+        "surplus_within_remaining_private": 2,
+        "valid_multiple_private_only": 8,
+        "valid_private_only": 26,
+        "wrong_references_in_duplicate_groups": 0
+      },
+      "private": {
+        "out_of_domain": 12,
+        "rows": 40,
+        "valid": 28,
+        "valid_alternative_witness": 8,
+        "valid_multiple": 8,
+        "wrong_in_domain": 0
+      },
+      "public": {
+        "out_of_domain": 0,
+        "rows": 3,
+        "valid": 3,
+        "valid_alternative_witness": 0,
+        "valid_multiple": 0,
+        "wrong_in_domain": 0
+      }
+    },
+    "abc397_d": {
+      "diagnostics": {
+        "equation_holds_but_positivity_fails": 1,
+        "no_admissible_pair": 1
+      },
+      "overlap": {
+        "distinct_inputs": 40,
+        "distinct_private_only": 37,
+        "duplicate_groups": 3,
+        "duplicate_groups_with_different_reference_tokens": 0,
+        "excluded_inputs_in_duplicate_groups": 0,
+        "mixed_pairs": 3,
+        "occurrences_in_duplicate_groups": 6,
+        "private_copies_of_public": 3,
+        "private_only_pairs": 0,
+        "private_only_triplets": 0,
+        "surplus_within_remaining_private": 0,
+        "valid_multiple_private_only": 0,
+        "valid_private_only": 36,
+        "wrong_references_in_duplicate_groups": 0
+      },
+      "private": {
+        "out_of_domain": 0,
+        "rows": 40,
+        "valid": 39,
+        "valid_alternative_witness": 0,
+        "valid_multiple": 0,
+        "wrong_in_domain": 1
+      },
+      "public": {
+        "out_of_domain": 0,
+        "rows": 3,
+        "valid": 3,
+        "valid_alternative_witness": 0,
+        "valid_multiple": 0,
+        "wrong_in_domain": 0
+      }
+    },
+    "arc192_b": {
+      "diagnostics": {
+        "legal_label_wrong_winner": 1
+      },
+      "overlap": {
+        "distinct_inputs": 40,
+        "distinct_private_only": 37,
+        "duplicate_groups": 3,
+        "duplicate_groups_with_different_reference_tokens": 0,
+        "excluded_inputs_in_duplicate_groups": 0,
+        "mixed_pairs": 3,
+        "occurrences_in_duplicate_groups": 6,
+        "private_copies_of_public": 3,
+        "private_only_pairs": 0,
+        "private_only_triplets": 0,
+        "surplus_within_remaining_private": 0,
+        "valid_multiple_private_only": 0,
+        "valid_private_only": 36,
+        "wrong_references_in_duplicate_groups": 0
+      },
+      "private": {
+        "out_of_domain": 0,
+        "rows": 40,
+        "valid": 39,
+        "valid_alternative_witness": 0,
+        "valid_multiple": 0,
+        "wrong_in_domain": 1
+      },
+      "public": {
+        "out_of_domain": 0,
+        "rows": 3,
+        "valid": 3,
+        "valid_alternative_witness": 0,
+        "valid_multiple": 0,
+        "wrong_in_domain": 0
+      }
+    }
+  },
+  "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+  "file_bytes": 134303240,
+  "file_rows": 175,
+  "file_sha256": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5",
+  "pairs_agreeing": 171,
+  "totals": {
+    "overlap": {
+      "distinct_inputs": 159,
+      "distinct_private_only": 148,
+      "duplicate_groups": 11,
+      "duplicate_groups_with_different_reference_tokens": 0,
+      "excluded_inputs_in_duplicate_groups": 0,
+      "mixed_pairs": 8,
+      "occurrences_in_duplicate_groups": 23,
+      "private_copies_of_public": 8,
+      "private_only_pairs": 2,
+      "private_only_triplets": 1,
+      "surplus_within_remaining_private": 4,
+      "valid_multiple_private_only": 8,
+      "valid_private_only": 132,
+      "wrong_references_in_duplicate_groups": 0
+    },
+    "private": {
+      "out_of_domain": 14,
+      "rows": 160,
+      "valid": 144,
+      "valid_alternative_witness": 8,
+      "valid_multiple": 8,
+      "wrong_in_domain": 2
+    },
+    "public": {
+      "out_of_domain": 0,
+      "rows": 11,
+      "valid": 11,
+      "valid_alternative_witness": 0,
+      "valid_multiple": 0,
+      "wrong_in_domain": 0
+    }
+  }
+}
