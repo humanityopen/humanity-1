@@ -1,0 +1,69 @@
+{
+  "author": "HumanityAI",
+  "challenge_P36": {
+    "limits": "Internal diagnostic after the P31 training design. Both the text and the range of totals changed. Field scoring requires a parseable, terminated answer. An unscorable field counts as a miss. Failure cannot be attributed to digit count alone.",
+    "method": "Original SFT compared with 64 extra steps of DPO with a distractor inside the passage (hard), DPO with a distractor that is absent (easy), and SFT on the preferred answers (matched). Primo selects the first group. Lettore uses labels. A group requires all eight answers."
+  },
+  "date": "2026-12-30",
+  "excerpts": {
+    "limits": "Hand-selected. No inconsistent complete passages, so this cannot measure detection of real errors. The rules are descriptive and were written after inspecting these texts."
+  },
+  "id": "HumanityAI-P31-01",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "method": {
+    "cold_replays": 2,
+    "context": 128,
+    "decoding": "full vocabulary greedy",
+    "distinct_seeds": 1,
+    "dtype": "FP32 parameters with BF16 autocast",
+    "epochs_pre": 2,
+    "generated_limit": 19,
+    "hardware": "NVIDIA L4",
+    "parameters": 31730176,
+    "positions_epoch": 33554432,
+    "pretraining": "synthetic only",
+    "rlvr_scheduled": 32,
+    "stages": {
+      "control": "sft2 plus matched supervised steps",
+      "dpo": "sft plus synthetic preferences",
+      "init": "random weights",
+      "pre": "next token training",
+      "rlvr": "dpo plus verifiable rewards",
+      "sft": "pre plus supervised fine-tuning",
+      "sft2": "sft plus additional supervised examples",
+      "sft_no_pre": "secondary ablation with the same vocabulary and SFT, no pretraining updates"
+    },
+    "updates": {
+      "control": 6,
+      "dpo": 64,
+      "init": 0,
+      "pre": 4096,
+      "rlvr": 6,
+      "sft": 384,
+      "sft2": 64
+    },
+    "vocabulary": 512
+  },
+  "provenance": "Internal counts. File digests identify sealed internal records. This summary does not contain test items or parameters. It permits aggregate checks only.",
+  "purpose": "Short numeric transcription in Italian and English. Exact answer and EOS required. An external program checks arithmetic. No ranking or general model quality claim.",
+  "sha256": {
+    "ablation_documents": "4887640e72838eaa2d555ff0c08f16aded817926413d16d65df34e40cb7183e0",
+    "ablation_synthetic": "ecae14d8be30e4043f646acb82f64136888563f3c1c12df04a43ffa9344b23ed",
+    "challenge_P36": "6bddaca9e20842c9ab4284cdc8cc009d3b5940a3af0c144ea76e296f0266bfd9",
+    "documents": "ef4120a16e93554390ba3407490b246b83e2d9e48588d4d7217ff80c8e197370",
+    "synthetic": "5446ed3a97e3ea3ad1ba9a76741f212cc881a3d0c12cb6be94bb18cf079ce30b",
+    "training": "a74b005b03d69d0806235ced630fa7b46df638b03c7076833ea7d785475e7ba9"
+  },
+  "synthetic": {
+    "group_definition": "Both variants in both languages correct with EOS.",
+    "principal": "rlvr_minus_control",
+    "rule_keys": {
+      "etichette": "field labels",
+      "primi": "first numbers",
+      "primi_con_intestazione": "first numbers including header"
+    },
+    "secondary_ablation": "sft_minus_sft_no_pre",
+    "threshold": "At least eight net groups, exact two-sided paired sign p <= 0.05, no loss in either language, no increase in readable inventions. Exploratory, one seed only."
+  }
+}

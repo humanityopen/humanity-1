@@ -1,10 +1,22 @@
 # HumanityAI · An independent, distributed AI lab
 
-We want people who do not share a building or a compute budget to be able to train, test and challenge a language model together. Today we experiment with adapters on existing open-weight models. Our long-term goal is to train our own foundation model and make the evidence for each step public.
+We want people who do not share a building or a compute budget to be able to train, test and challenge a language model together. We train adapters for open-weight models and have built a small decoder from a random initialization. Our long-term goal is to train our own foundation model and make the evidence for each step public.
 
 [Visit HumanityAI](https://humanityopen.ai/en/?utm_source=github&utm_medium=referral&utm_campaign=laboratorio_aperto) · [Italiano](#italiano) · [Research archive](research/notes-2026-12-29/README.en.md) · [Project finances](TRANSPARENCY.md) · [Contributing](CONTRIBUTING.md)
 
-## Start with a result you can check
+## Where does our first model fail?
+
+We trained all 31,730,176 parameters of P31 on short synthetic Italian and English tables. On its familiar task, the final branch transcribed 992 of 1,024 unseen prompts. On 32 hand-picked public passages, it transcribed 7. A first-number rule got 25. None of the four variants in a separate stress test copied a visible total correctly under strict scoring when both the wording and the digit widths changed.
+
+| What you can check | Where to start | Hardware |
+| --- | --- | --- |
+| Regenerate the vocabulary and 33,554,432 input positions | [P31 training source](research/HumanityAI-P31-Train-01/README.en.md) | CPU for data, L4 for full training |
+| Recount correct groups and paired losses | [P31, A31 and P36](research/HumanityAI-P31-01/README.en.md) | CPU |
+| Compare preferences and reinforcement with more supervision on Humanity 2 8B | [L22 and R30 on 4,960 scored outputs](research/HumanityAI-H2-8B-01/README.en.md) | CPU |
+
+In both main 8B trials, continued supervision solved more cases. Both intervals include zero. Our next question is whether more varied training data improve transfer to independent sources. Keep any fresh test examples private until the experiment is frozen. We welcome public protocols and aggregate reproductions in the [issue tracker](https://github.com/humanityopen/humanity-1/issues/new).
+
+## Can a neural network improve an assignment?
 
 Assign eight jobs to eight different workers at the lowest total cost. Can a small neural network choose a useful starting order for local search? We trained a 37,681-parameter scorer on 4,256 synthetic matrices. The follow-up study froze the procedure before testing fresh seeds from the same generator.
 
@@ -57,7 +69,9 @@ Start with one of the 46 cases where the learned policy costs more. Share a smal
 
 ## Italiano
 
-HumanityAI è un laboratorio indipendente e decentralizzato. Vogliamo costruire una rete di persone capaci di addestrare un modello insieme e di controllarne i risultati. Oggi lavoriamo sugli adattatori di modelli esistenti. L’addestramento di un nostro modello di base rimane un obiettivo di ricerca.
+HumanityAI è un laboratorio indipendente e decentralizzato. Vogliamo costruire una rete di persone capaci di addestrare un modello insieme e di controllarne i risultati. Oltre agli adattatori abbiamo costruito da zero P31, un piccolo modello bilingue specializzato. Un nostro modello linguistico generale rimane l’obiettivo di lungo periodo.
+
+Il ramo finale di P31 trascrive 992 schede sintetiche su 1.024 e 7 estratti pubblici su 32. Una regola elementare trascrive 25 estratti. Puoi [rigenerare i dati e leggere il codice di addestramento](research/HumanityAI-P31-Train-01/README.md), [ricontare gli esiti di P31](research/HumanityAI-P31-01/README.md) o [controllare i due esperimenti sull’8B](research/HumanityAI-H2-8B-01/README.md). I conteggi si rifanno senza GPU. Per addestrare la rete serve calcolo separato.
 
 Il primo contributo utile è una replica. Nel [secondo campione AS8](research/AS8/README.md) il metodo appreso costa più di quello greedy in 46 casi. Aiutaci a spiegare dove fallisce. Nelle [18 note tecniche](research/notes-2026-12-29/README.md) trovi anche i risultati negativi, le stime ritirate e i limiti delle verifiche. Il 76,91 era un calcolo interno e il 92,5% era affetto da sovrapposizione con il materiale di addestramento. Ritiriamo anche la promessa di un miliardo di token gratuiti al mese per persona.
 

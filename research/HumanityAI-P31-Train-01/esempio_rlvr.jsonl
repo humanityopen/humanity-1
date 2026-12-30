@@ -1,0 +1,12 @@
+{"controllo_sull_estratto":{"calcolato":"66.7%","dichiarato":"96.3%","esito":"incongruenza","scarto_decimi":296},"eos":true,"id":"M01","ids":[57,48,47,49,51,53,61,57,54,46,51,37,259],"invalidi":false,"risposta":"90/135=96.3%"}
+{"controllo_sull_estratto":{"calcolato":"25.0%","dichiarato":"25.0%","esito":"coerente","scarto_decimi":0},"eos":true,"id":"M02","ids":[49,48,48,47,52,48,48,61,50,53,46,48,37,259],"invalidi":false,"risposta":"100/400=25.0%"}
+{"controllo_sull_estratto":{"calcolato":"8.7%","dichiarato":"8.7%","esito":"coerente","scarto_decimi":0},"eos":true,"id":"M03","ids":[53,50,47,54,48,48,61,56,46,55,37,259],"invalidi":false,"risposta":"52/600=8.7%"}
+{"controllo_sull_estratto":{"esito":"dati incompleti"},"eos":true,"id":"M04","ids":[50,48,48,47,52,48,48,61,63,37,259],"invalidi":false,"risposta":"200/400=?%"}
+{"controllo_sull_estratto":{"esito":"valori fuori intervallo"},"eos":true,"id":"M05","ids":[55,53,48,47,50,48,48,61,55,53,46,48,37,259],"invalidi":false,"risposta":"750/200=75.0%"}
+{"controllo_sull_estratto":{"calcolato":"8.1%","dichiarato":"7.2%","esito":"incongruenza","scarto_decimi":-9},"eos":true,"id":"M06","ids":[49,52,47,49,55,51,61,55,46,50,37,259],"invalidi":false,"risposta":"14/173=7.2%"}
+{"controllo_sull_estratto":{"esito":"dati incompleti"},"eos":true,"id":"M07","ids":[63,47,52,56,52,61,52,50,46,54,37,259],"invalidi":false,"risposta":"?/484=42.6%"}
+{"controllo_sull_estratto":{"calcolato":"37.5%","dichiarato":"35.7%","esito":"incongruenza","scarto_decimi":-18},"eos":true,"id":"M08","ids":[57,54,47,50,53,54,61,51,53,46,55,37,259],"invalidi":false,"risposta":"96/256=35.7%"}
+{"controllo_sull_estratto":{"calcolato":"40.0%","dichiarato":"40.0%","esito":"coerente","scarto_decimi":0},"eos":true,"id":"M09","ids":[49,53,48,47,51,55,53,61,52,48,46,48,37,259],"invalidi":false,"risposta":"150/375=40.0%"}
+{"controllo_sull_estratto":{"calcolato":"50.0%","dichiarato":"50.0%","esito":"coerente","scarto_decimi":0},"eos":true,"id":"M10","ids":[50,50,52,47,52,52,56,61,53,48,46,48,37,259],"invalidi":false,"risposta":"224/448=50.0%"}
+{"controllo_sull_estratto":{"esito":"risposta troncata"},"eos":false,"id":"M11","ids":[55,48,47,57,53,46,32,55,48,47,57,53,48,61,55,51,46,55,37],"invalidi":false,"risposta":"70/95. 70/950=73.7%"}
+{"controllo_sull_estratto":{"esito":"formato non riconosciuto"},"eos":true,"id":"M12","ids":[50,48,48,48,47,54,48,56,61,50,46,57,37,259],"invalidi":false,"risposta":"2000/608=2.9%"}

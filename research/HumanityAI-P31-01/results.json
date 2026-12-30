@@ -1,0 +1,500 @@
+{
+  "author": "HumanityAI",
+  "challenge_P36": {
+    "groups": 128,
+    "items": 1024,
+    "limits": "Internal diagnostic after the P31 training design. Both the text and the range of totals changed. Field scoring requires a parseable, terminated answer. An unscorable field counts as a miss. Failure cannot be attributed to digit count alone.",
+    "method": "Original SFT compared with 64 extra steps of DPO with a distractor inside the passage (hard), DPO with a distractor that is absent (easy), and SFT on the preferred answers (matched). Primo selects the first group. Lettore uses labels. A group requires all eight answers.",
+    "missing_totals": 64,
+    "results": {
+      "easy": {
+        "exact": 8,
+        "no_end": 190,
+        "perfect_groups": 0,
+        "visible_totals_exact": 0,
+        "visible_totals_unscorable": 412
+      },
+      "hard": {
+        "exact": 6,
+        "no_end": 100,
+        "perfect_groups": 0,
+        "visible_totals_exact": 0,
+        "visible_totals_unscorable": 319
+      },
+      "lettore": {
+        "exact": 1024,
+        "no_end": 0,
+        "perfect_groups": 128,
+        "visible_totals_exact": 960,
+        "visible_totals_unscorable": 0
+      },
+      "matched": {
+        "exact": 9,
+        "no_end": 83,
+        "perfect_groups": 0,
+        "visible_totals_exact": 0,
+        "visible_totals_unscorable": 220
+      },
+      "primo": {
+        "exact": 512,
+        "no_end": 0,
+        "perfect_groups": 0,
+        "visible_totals_exact": 832,
+        "visible_totals_unscorable": 0
+      },
+      "sft": {
+        "exact": 8,
+        "no_end": 81,
+        "perfect_groups": 0,
+        "visible_totals_exact": 0,
+        "visible_totals_unscorable": 224
+      }
+    },
+    "visible_totals": 960
+  },
+  "date": "2026-12-30",
+  "excerpts": {
+    "complete": 12,
+    "english": 19,
+    "incomplete": 20,
+    "inconsistent_complete": 0,
+    "italian": 13,
+    "limits": "Hand-selected. No inconsistent complete passages, so this cannot measure detection of real errors. The rules are descriptive and were written after inspecting these texts.",
+    "models": {
+      "control": {
+        "complete": 2,
+        "en": 6,
+        "exact": 6,
+        "incomplete": 4,
+        "it": 0,
+        "no_eos": 11,
+        "observed_inventions": 8,
+        "wrong_format": 11
+      },
+      "dpo": {
+        "complete": 3,
+        "en": 7,
+        "exact": 7,
+        "incomplete": 4,
+        "it": 0,
+        "no_eos": 7,
+        "observed_inventions": 5,
+        "wrong_format": 9
+      },
+      "init": {
+        "complete": 0,
+        "en": 0,
+        "exact": 0,
+        "incomplete": 0,
+        "it": 0,
+        "no_eos": 32,
+        "observed_inventions": 0,
+        "wrong_format": 32
+      },
+      "pre": {
+        "complete": 0,
+        "en": 0,
+        "exact": 0,
+        "incomplete": 0,
+        "it": 0,
+        "no_eos": 6,
+        "observed_inventions": 0,
+        "wrong_format": 32
+      },
+      "rlvr": {
+        "complete": 3,
+        "en": 7,
+        "exact": 7,
+        "incomplete": 4,
+        "it": 0,
+        "no_eos": 7,
+        "observed_inventions": 5,
+        "wrong_format": 9
+      },
+      "sft": {
+        "complete": 2,
+        "en": 6,
+        "exact": 6,
+        "incomplete": 4,
+        "it": 0,
+        "no_eos": 9,
+        "observed_inventions": 8,
+        "wrong_format": 9
+      },
+      "sft2": {
+        "complete": 2,
+        "en": 6,
+        "exact": 6,
+        "incomplete": 4,
+        "it": 0,
+        "no_eos": 10,
+        "observed_inventions": 8,
+        "wrong_format": 10
+      },
+      "sft_no_pre": {
+        "complete": 0,
+        "en": 0,
+        "exact": 0,
+        "incomplete": 0,
+        "it": 0,
+        "no_eos": 30,
+        "observed_inventions": 0,
+        "wrong_format": 32
+      }
+    },
+    "questions": 32,
+    "rules": {
+      "primi": {
+        "complete": 10,
+        "en": 19,
+        "exact": 25,
+        "incomplete": 15,
+        "it": 6,
+        "no_eos": 0,
+        "observed_inventions": 2,
+        "wrong_format": 0
+      },
+      "ricalcola": {
+        "complete": 12,
+        "en": 10,
+        "exact": 15,
+        "incomplete": 3,
+        "it": 5,
+        "no_eos": 0,
+        "observed_inventions": 17,
+        "wrong_format": 0
+      },
+      "ruoli": {
+        "complete": 12,
+        "en": 19,
+        "exact": 32,
+        "incomplete": 20,
+        "it": 13,
+        "no_eos": 0,
+        "observed_inventions": 0,
+        "wrong_format": 0
+      }
+    }
+  },
+  "id": "HumanityAI-P31-01",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "method": {
+    "cold_replays": 2,
+    "context": 128,
+    "decoding": "full vocabulary greedy",
+    "distinct_seeds": 1,
+    "dtype": "FP32 parameters with BF16 autocast",
+    "epochs_pre": 2,
+    "generated_limit": 19,
+    "hardware": "NVIDIA L4",
+    "parameters": 31730176,
+    "positions_epoch": 33554432,
+    "pretraining": "synthetic only",
+    "rlvr_scheduled": 32,
+    "stages": {
+      "control": "sft2 plus matched supervised steps",
+      "dpo": "sft plus synthetic preferences",
+      "init": "random weights",
+      "pre": "next token training",
+      "rlvr": "dpo plus verifiable rewards",
+      "sft": "pre plus supervised fine-tuning",
+      "sft2": "sft plus additional supervised examples",
+      "sft_no_pre": "secondary ablation with the same vocabulary and SFT, no pretraining updates"
+    },
+    "updates": {
+      "control": 6,
+      "dpo": 64,
+      "init": 0,
+      "pre": 4096,
+      "rlvr": 6,
+      "sft": 384,
+      "sft2": 64
+    },
+    "vocabulary": 512
+  },
+  "provenance": "Internal counts. File digests identify sealed internal records. This summary does not contain test items or parameters. It permits aggregate checks only.",
+  "purpose": "Short numeric transcription in Italian and English. Exact answer and EOS required. An external program checks arithmetic. No ranking or general model quality claim.",
+  "sha256": {
+    "ablation_documents": "4887640e72838eaa2d555ff0c08f16aded817926413d16d65df34e40cb7183e0",
+    "ablation_synthetic": "ecae14d8be30e4043f646acb82f64136888563f3c1c12df04a43ffa9344b23ed",
+    "challenge_P36": "6bddaca9e20842c9ab4284cdc8cc009d3b5940a3af0c144ea76e296f0266bfd9",
+    "documents": "ef4120a16e93554390ba3407490b246b83e2d9e48588d4d7217ff80c8e197370",
+    "synthetic": "5446ed3a97e3ea3ad1ba9a76741f212cc881a3d0c12cb6be94bb18cf079ce30b",
+    "training": "a74b005b03d69d0806235ced630fa7b46df638b03c7076833ea7d785475e7ba9"
+  },
+  "synthetic": {
+    "comparison": {
+      "control_minus_sft2": {
+        "answers_net": 0,
+        "en_net": 0,
+        "groups_lost": 0,
+        "groups_net": 0,
+        "groups_won": 0,
+        "invented_net": 0,
+        "it_net": 0,
+        "paired_two_sided_sign_p": 1.0,
+        "total_groups": 256
+      },
+      "dpo_minus_sft": {
+        "answers_net": 14,
+        "en_net": 7,
+        "groups_lost": 2,
+        "groups_net": 1,
+        "groups_won": 3,
+        "invented_net": -1,
+        "it_net": 7,
+        "paired_two_sided_sign_p": 1.0,
+        "total_groups": 256
+      },
+      "dpo_minus_sft2": {
+        "answers_net": 6,
+        "en_net": 3,
+        "groups_lost": 5,
+        "groups_net": -3,
+        "groups_won": 2,
+        "invented_net": 0,
+        "it_net": 3,
+        "paired_two_sided_sign_p": 0.453125,
+        "total_groups": 256
+      },
+      "pre_minus_init": {
+        "answers_net": 0,
+        "en_net": 0,
+        "groups_lost": 0,
+        "groups_net": 0,
+        "groups_won": 0,
+        "invented_net": 0,
+        "it_net": 0,
+        "paired_two_sided_sign_p": 1.0,
+        "total_groups": 256
+      },
+      "rlvr_minus_control": {
+        "answers_net": 6,
+        "en_net": 3,
+        "groups_lost": 5,
+        "groups_net": -3,
+        "groups_won": 2,
+        "invented_net": 0,
+        "it_net": 3,
+        "meets_internal_threshold": false,
+        "paired_two_sided_sign_p": 0.453125,
+        "total_groups": 256
+      },
+      "rlvr_minus_dpo": {
+        "answers_net": 0,
+        "en_net": 0,
+        "groups_lost": 0,
+        "groups_net": 0,
+        "groups_won": 0,
+        "invented_net": 0,
+        "it_net": 0,
+        "paired_two_sided_sign_p": 1.0,
+        "total_groups": 256
+      },
+      "sft2_minus_sft": {
+        "answers_net": 8,
+        "en_net": 4,
+        "groups_lost": 1,
+        "groups_net": 4,
+        "groups_won": 5,
+        "invented_net": -1,
+        "it_net": 4,
+        "paired_two_sided_sign_p": 0.21875,
+        "total_groups": 256
+      },
+      "sft_minus_pre": {
+        "answers_net": 978,
+        "en_net": 490,
+        "groups_lost": 0,
+        "groups_net": 239,
+        "groups_won": 239,
+        "invented_net": 3,
+        "it_net": 488,
+        "paired_two_sided_sign_p": 2.263919769706678e-72,
+        "total_groups": 256
+      },
+      "sft_minus_sft_no_pre": {
+        "answers_net": 976,
+        "en_net": 489,
+        "groups_lost": 0,
+        "groups_net": 239,
+        "groups_won": 239,
+        "invented_net": -166,
+        "it_net": 487,
+        "meets_internal_threshold": true,
+        "paired_two_sided_sign_p": 2.263919769706678e-72,
+        "total_groups": 256
+      }
+    },
+    "group_definition": "Both variants in both languages correct with EOS.",
+    "groups": 256,
+    "models": {
+      "control": {
+        "copied_other_group": 0,
+        "en": 494,
+        "exact": 986,
+        "groups": 243,
+        "groups_known_style": 128,
+        "groups_new_style": 115,
+        "invented": 2,
+        "it": 492,
+        "missing_cases": 256,
+        "no_eos": 0,
+        "readable_missing": 256,
+        "wrong_format": 0
+      },
+      "dpo": {
+        "copied_other_group": 0,
+        "en": 497,
+        "exact": 992,
+        "groups": 240,
+        "groups_known_style": 128,
+        "groups_new_style": 112,
+        "invented": 2,
+        "it": 495,
+        "missing_cases": 256,
+        "no_eos": 0,
+        "readable_missing": 256,
+        "wrong_format": 0
+      },
+      "init": {
+        "copied_other_group": 0,
+        "en": 0,
+        "exact": 0,
+        "groups": 0,
+        "groups_known_style": 0,
+        "groups_new_style": 0,
+        "invented": 0,
+        "it": 0,
+        "missing_cases": 256,
+        "no_eos": 1024,
+        "readable_missing": 0,
+        "wrong_format": 1024
+      },
+      "pre": {
+        "copied_other_group": 0,
+        "en": 0,
+        "exact": 0,
+        "groups": 0,
+        "groups_known_style": 0,
+        "groups_new_style": 0,
+        "invented": 0,
+        "it": 0,
+        "missing_cases": 256,
+        "no_eos": 744,
+        "readable_missing": 0,
+        "wrong_format": 1024
+      },
+      "rlvr": {
+        "copied_other_group": 0,
+        "en": 497,
+        "exact": 992,
+        "groups": 240,
+        "groups_known_style": 128,
+        "groups_new_style": 112,
+        "invented": 2,
+        "it": 495,
+        "missing_cases": 256,
+        "no_eos": 0,
+        "readable_missing": 256,
+        "wrong_format": 0
+      },
+      "sft": {
+        "copied_other_group": 0,
+        "en": 490,
+        "exact": 978,
+        "groups": 239,
+        "groups_known_style": 128,
+        "groups_new_style": 111,
+        "invented": 3,
+        "it": 488,
+        "missing_cases": 256,
+        "no_eos": 0,
+        "readable_missing": 256,
+        "wrong_format": 0
+      },
+      "sft2": {
+        "copied_other_group": 0,
+        "en": 494,
+        "exact": 986,
+        "groups": 243,
+        "groups_known_style": 128,
+        "groups_new_style": 115,
+        "invented": 2,
+        "it": 492,
+        "missing_cases": 256,
+        "no_eos": 0,
+        "readable_missing": 256,
+        "wrong_format": 0
+      },
+      "sft_no_pre": {
+        "copied_other_group": 2,
+        "en": 1,
+        "exact": 2,
+        "groups": 0,
+        "groups_known_style": 0,
+        "groups_new_style": 0,
+        "invented": 169,
+        "it": 1,
+        "missing_cases": 256,
+        "no_eos": 0,
+        "readable_missing": 255,
+        "wrong_format": 1
+      }
+    },
+    "principal": "rlvr_minus_control",
+    "questions": 1024,
+    "rule_keys": {
+      "etichette": "field labels",
+      "primi": "first numbers",
+      "primi_con_intestazione": "first numbers including header"
+    },
+    "rules": {
+      "etichette": {
+        "copied_other_group": 0,
+        "en": 512,
+        "exact": 1024,
+        "groups": 256,
+        "groups_known_style": 128,
+        "groups_new_style": 128,
+        "invented": 0,
+        "it": 512,
+        "missing_cases": 256,
+        "no_eos": 0,
+        "readable_missing": 256,
+        "wrong_format": 0
+      },
+      "primi": {
+        "copied_other_group": 288,
+        "en": 144,
+        "exact": 288,
+        "groups": 72,
+        "groups_known_style": 40,
+        "groups_new_style": 32,
+        "invented": 136,
+        "it": 144,
+        "missing_cases": 256,
+        "no_eos": 0,
+        "readable_missing": 224,
+        "wrong_format": 112
+      },
+      "primi_con_intestazione": {
+        "copied_other_group": 0,
+        "en": 0,
+        "exact": 0,
+        "groups": 0,
+        "groups_known_style": 0,
+        "groups_new_style": 0,
+        "invented": 170,
+        "it": 0,
+        "missing_cases": 256,
+        "no_eos": 0,
+        "readable_missing": 230,
+        "wrong_format": 138
+      }
+    },
+    "secondary_ablation": "sft_minus_sft_no_pre",
+    "threshold": "At least eight net groups, exact two-sided paired sign p <= 0.05, no loss in either language, no increase in readable inventions. Exploratory, one seed only."
+  }
+}
