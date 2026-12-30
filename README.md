@@ -4,6 +4,14 @@ We want people who do not share a building or a compute budget to be able to tra
 
 [Visit HumanityAI](https://humanityopen.ai/en/?utm_source=github&utm_medium=referral&utm_campaign=laboratorio_aperto) · [Italiano](#italiano) · [Research archive](research/notes-2026-12-29/README.en.md) · [Project finances](TRANSPARENCY.md) · [Contributing](CONTRIBUTING.md)
 
+## What does a stronger control change?
+
+In [P39, a bilingual reading experiment](research/HumanityAI-P39-01/README.en.md), we trained a 4.8 million parameter decoder from random weights on short passages of Italian and English prose. On held-out sources, it predicted the next byte better than the counter we had chosen in advance. A stronger counting method tested afterwards beat the model in both languages.
+
+In [P41, choosing numbers for a calculation](research/HumanityAI-P41-01/README.en.md), the branch with preference training and reinforcement passed 21 of 40 public excerpts. Continued supervision passed 22. Sorting the only two integers passed all 40. When a third number appeared in a separate synthetic test, the reinforcement branch fell from 248 to 146 passes in 256 cases. The next test asks which number the question actually refers to.
+
+Both releases include aggregate data and offline checks. The checks reproduce the arithmetic. They leave the source text and individual answers private.
+
 ## Where does our first model fail?
 
 We trained all 31,730,176 parameters of P31 on short synthetic Italian and English tables. On its familiar task, the final branch transcribed 992 of 1,024 unseen prompts. On 32 hand-picked public passages, it transcribed 7. A first-number rule got 25. None of the four variants in a separate stress test copied a visible total correctly under strict scoring when both the wording and the digit widths changed.
@@ -70,6 +78,10 @@ Start with one of the 46 cases where the learned policy costs more. Share a smal
 ## Italiano
 
 HumanityAI è un laboratorio indipendente e decentralizzato. Vogliamo costruire una rete di persone capaci di addestrare un modello insieme e di controllarne i risultati. Oltre agli adattatori abbiamo costruito da zero P31, un piccolo modello bilingue specializzato. Un nostro modello linguistico generale rimane l’obiettivo di lungo periodo.
+
+Nel [test di lettura P39](research/HumanityAI-P39-01/README.md) abbiamo addestrato da zero un modello da 4,8 milioni di parametri su prosa italiana e inglese. Sulle fonti tenute da parte, il modello prevede il byte successivo meglio del contatore scelto in anticipo. Un contatore più forte, provato dopo, batte il modello in entrambe le lingue.
+
+In [P41](research/HumanityAI-P41-01/README.md) chiediamo di scegliere gli operandi per il calcolo. Il percorso con preferenze e rinforzo supera 21 brani pubblici su 40, la sola supervisione 22. Ordinare i due interi basta in tutti e 40 i casi. In una seconda prova sintetica basta aggiungere un terzo numero per far scendere il ramo con rinforzo da 248 a 146 successi su 256. Puoi rifare i conti sui dati aggregati di entrambi gli studi senza GPU. I testi di prova e le singole risposte restano riservati.
 
 Il ramo finale di P31 trascrive 992 schede sintetiche su 1.024 e 7 estratti pubblici su 32. Una regola elementare trascrive 25 estratti. Puoi [rigenerare i dati e leggere il codice di addestramento](research/HumanityAI-P31-Train-01/README.md), [ricontare gli esiti di P31](research/HumanityAI-P31-01/README.md) o [controllare i due esperimenti sull’8B](research/HumanityAI-H2-8B-01/README.md). I conteggi si rifanno senza GPU. Per addestrare la rete serve calcolo separato.
 

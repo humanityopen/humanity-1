@@ -1,0 +1,9 @@
+method,neither,plain_only,tagged_only,both
+origin,128,0,0,0
+sft,91,21,3,13
+dpo,100,18,3,7
+rlvr,101,17,2,8
+sft2,87,26,2,13
+control,91,23,1,13
+strict2,0,128,0,0
+strip,0,0,0,128
