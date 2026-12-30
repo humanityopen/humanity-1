@@ -28,6 +28,14 @@ python3 -B -I -S verifiche/verifica_1click_humanity.py --ledger-only
 
 The optional Hugging Face demo requests up to 20 seconds of ZeroGPU time after confirmation. It uses the visitor's quota. Paid plans may automatically use credit beyond the allowance. The local checks above require no account or GPU.
 
+## New evidence and ways to replicate it
+
+- [Three training stages versus more supervision](research/HumanityAI-8B-30B/README.md). In a controlled test of 192 short tasks, the 8B adapter after SFT, DPO and RLVR got 59 answers right. Continuing supervision got 64. A simple rule that ignores the requested identifier got 144. The result exposes a shortcut in this test. The package checks the arithmetic from aggregate counts. It cannot reproduce the original GPU run by itself.
+- [Real Qwen fine-tuning throughput](research/HumanityAI-BF16-20/README.md). Compare 20 measurements on L4 and two A100 configurations with the original input sizes and billing rates. H100 was unavailable for this comparison. These rates are historical, and throughput does not measure answer quality.
+- [The 46 losses](research/AS8-case-study/README.md). A small offline script checks all 40,320 possible assignments in each of the 46 cases where the learned route lost. Changing exactly three assignments can improve 23 of those cases. A useful next test would compare a frozen improvement rule against the same computational budget on fresh matrices.
+
+The two private lab machines are paused. The public evidence remains available. The project is seeking independent replications, including failures.
+
 ## What changed on 29 December 2026
 
 We are publishing the [18 review notes](research/notes-2026-12-29/README.md) with corrections, negative controls and unresolved questions. The [archived edition](https://doi.org/10.5281/zenodo.25767522) includes an English introduction and detailed notes in Italian. The reviews are internal.
@@ -54,6 +62,8 @@ HumanityAI è un laboratorio indipendente e decentralizzato. Vogliamo costruire 
 Il primo contributo utile è una replica. Nel [secondo campione AS8](research/AS8/README.md) il metodo appreso costa più di quello greedy in 46 casi. Aiutaci a spiegare dove fallisce. Nelle [18 note tecniche](research/notes-2026-12-29/README.md) trovi anche i risultati negativi, le stime ritirate e i limiti delle verifiche. Il 76,91 era un calcolo interno e il 92,5% era affetto da sovrapposizione con il materiale di addestramento. Ritiriamo anche la promessa di un miliardo di token gratuiti al mese per persona.
 
 [Sito](https://humanityopen.ai/?utm_source=github&utm_medium=referral&utm_campaign=laboratorio_aperto) · [Partecipa](https://humanityopen.ai/cluster/guida/) · [Guida a GPU e bandi](guides/calcolo.pdf) · [Conti](TRANSPARENCY.md)
+
+Sono disponibili il [confronto sui modelli 8B e 30B](research/HumanityAI-8B-30B/README.md), il [banco BF16](research/HumanityAI-BF16-20/README.md) e i [46 casi in cui il metodo appreso perde](research/AS8-case-study/AS8_02_46.csv). I due nodi privati del laboratorio sono in pausa. Accogliamo repliche indipendenti, comprese quelle con esito negativo.
 
 ## Credit and reuse
 

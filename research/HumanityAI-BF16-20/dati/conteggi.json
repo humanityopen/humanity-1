@@ -1,0 +1,41 @@
+{
+  "1024": {
+    "data_sha256": "8962d6852d02ee4a9697bb2082a0171448b1f42d652f1021ce5469a15d742607",
+    "groups": 7,
+    "per_update": {
+      "arithmetic_digits": 768,
+      "input_rows": 256,
+      "padded": 8192,
+      "processed": 8008,
+      "sums": 256,
+      "supervised": 4096
+    },
+    "rows_per_answer": 32
+  },
+  "1536": {
+    "data_sha256": "3a917e161e0cf0f3145801dcf31479b764b74c3438df586cca6248dc21952916",
+    "groups": 7,
+    "per_update": {
+      "arithmetic_digits": 294,
+      "input_rows": 98,
+      "padded": 3072,
+      "processed": 3022,
+      "sums": 98,
+      "supervised": 1568
+    },
+    "rows_per_answer": 49
+  },
+  "512": {
+    "data_sha256": "745132e7579b7151d59a67cd74c0c8e103955d5c4080dd21eceeaf01f710f16c",
+    "groups": 7,
+    "per_update": {
+      "arithmetic_digits": 48,
+      "input_rows": 67,
+      "padded": 1024,
+      "processed": 1018,
+      "sums": 16,
+      "supervised": 128
+    },
+    "rows_per_answer": 8
+  }
+}

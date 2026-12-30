@@ -20,13 +20,12 @@ Thank you for your interest in contributing to HumanityAI (`humanityopen.ai`). W
    - Fork `https://github.com/humanityopen/humanity-1` and create a focused branch (`fix/...`, `feat/...`, `paper/...`).
    - Keep commits small and descriptive.
    - Include unit tests covering both normal paths and error paths (e.g., invalid input, zero balance, replay protection).
-   - Ensure all license headers remain compatible with **Apache 2.0**.
+   - Name the author and source of anything you did not create. Preserve required notices.
 
-## Licensing of Contributions
+## Licensing of contributions
 
-By submitting a contribution to this repository, you agree that your contribution will be licensed under the **Apache License 2.0** (see [LICENSE](LICENSE)).
+By contributing original code you agree to release it under [Apache License 2.0](LICENSE). By contributing original research notes or data for publication you agree to release those materials under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Existing third-party assets and model weights retain their own terms. Please contribute only material you are entitled to share.
 
 ## Contact
 
-- General & research coordination: `info@humanityopen.ai`
-- Security disclosures: `security@humanityopen.ai`
+Write to [info@humanityopen.ai](mailto:info@humanityopen.ai). For a security concern, follow our [private reporting guidance](SECURITY.md) and leave details out of public issues.

@@ -1,0 +1,1978 @@
+{
+  "generazione": {
+    "8M5_1536_vs_8M5_96": {
+      "sensibilita": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 2,
+            "non_nulli": 2,
+            "omettendo_un_blocco_pp": [
+              10.0,
+              30.0
+            ],
+            "p_segni": 0.5
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 3,
+            "omettendo_un_blocco_pp": [
+              11.111111111,
+              22.222222222
+            ],
+            "p_segni": 0.25
+          }
+        },
+        "dopo": 8,
+        "entrambe": 4,
+        "guadagni": 4,
+        "n": 20,
+        "nessuna": 12,
+        "p_righe": 0.125,
+        "perdite": 0,
+        "prima": 4,
+        "saldo_pp": 20.0
+      },
+      "stretta": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 2,
+            "non_nulli": 0,
+            "omettendo_un_blocco_pp": [
+              0.0,
+              0.0
+            ],
+            "p_segni": 1.0
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 0,
+            "omettendo_un_blocco_pp": [
+              0.0,
+              0.0
+            ],
+            "p_segni": 1.0
+          }
+        },
+        "dopo": 4,
+        "entrambe": 4,
+        "guadagni": 0,
+        "n": 20,
+        "nessuna": 16,
+        "p_righe": 1.0,
+        "perdite": 0,
+        "prima": 4,
+        "saldo_pp": 0.0
+      }
+    },
+    "8M5_1536_vs_8base_1536": {
+      "sensibilita": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 2,
+            "non_nulli": 1,
+            "omettendo_un_blocco_pp": [
+              -20.0,
+              0.0
+            ],
+            "p_segni": 1.0
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 6,
+            "omettendo_un_blocco_pp": [
+              -22.222222222,
+              0.0
+            ],
+            "p_segni": 0.78125
+          }
+        },
+        "dopo": 8,
+        "entrambe": 5,
+        "guadagni": 3,
+        "n": 20,
+        "nessuna": 7,
+        "p_righe": 0.7265625,
+        "perdite": 5,
+        "prima": 10,
+        "saldo_pp": -10.0
+      },
+      "stretta": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 2,
+            "non_nulli": 2,
+            "omettendo_un_blocco_pp": [
+              -20.0,
+              -20.0
+            ],
+            "p_segni": 0.5
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 3,
+            "omettendo_un_blocco_pp": [
+              -22.222222222,
+              -11.111111111
+            ],
+            "p_segni": 0.25
+          }
+        },
+        "dopo": 4,
+        "entrambe": 4,
+        "guadagni": 0,
+        "n": 20,
+        "nessuna": 12,
+        "p_righe": 0.125,
+        "perdite": 4,
+        "prima": 8,
+        "saldo_pp": -20.0
+      }
+    },
+    "8M5_96_vs_8base_96": {
+      "sensibilita": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 11,
+            "omettendo_un_blocco_pp": [
+              -16.363636364,
+              -13.636363636
+            ],
+            "p_segni": 0.000976562
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 4,
+            "omettendo_un_blocco_pp": [
+              -17.592592593,
+              -5.555555556
+            ],
+            "p_segni": 0.25
+          }
+        },
+        "dopo": 23,
+        "entrambe": 21,
+        "guadagni": 2,
+        "n": 120,
+        "nessuna": 77,
+        "p_righe": 0.000121117,
+        "perdite": 20,
+        "prima": 41,
+        "saldo_pp": -15.0
+      },
+      "stretta": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 11,
+            "omettendo_un_blocco_pp": [
+              -16.363636364,
+              -13.636363636
+            ],
+            "p_segni": 0.000976562
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 4,
+            "omettendo_un_blocco_pp": [
+              -17.592592593,
+              -5.555555556
+            ],
+            "p_segni": 0.25
+          }
+        },
+        "dopo": 23,
+        "entrambe": 21,
+        "guadagni": 2,
+        "n": 120,
+        "nessuna": 77,
+        "p_righe": 0.000121117,
+        "perdite": 20,
+        "prima": 41,
+        "saldo_pp": -15.0
+      }
+    },
+    "8base_1536_vs_8base_96": {
+      "sensibilita": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 8,
+            "omettendo_un_blocco_pp": [
+              6.363636364,
+              7.272727273
+            ],
+            "p_segni": 0.0078125
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 2,
+            "omettendo_un_blocco_pp": [
+              1.851851852,
+              7.407407407
+            ],
+            "p_segni": 0.5
+          }
+        },
+        "dopo": 49,
+        "entrambe": 41,
+        "guadagni": 8,
+        "n": 120,
+        "nessuna": 71,
+        "p_righe": 0.0078125,
+        "perdite": 0,
+        "prima": 41,
+        "saldo_pp": 6.666666667
+      },
+      "stretta": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 0,
+            "omettendo_un_blocco_pp": [
+              0.0,
+              0.0
+            ],
+            "p_segni": 1.0
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 0,
+            "omettendo_un_blocco_pp": [
+              0.0,
+              0.0
+            ],
+            "p_segni": 1.0
+          }
+        },
+        "dopo": 41,
+        "entrambe": 41,
+        "guadagni": 0,
+        "n": 120,
+        "nessuna": 79,
+        "p_righe": 1.0,
+        "perdite": 0,
+        "prima": 41,
+        "saldo_pp": 0.0
+      }
+    }
+  },
+  "holm_nativo": {
+    "estrazione": {
+      "30MoE_vs_30base": 1.0,
+      "8K1_vs_8base": 0.75,
+      "8K2_vs_8K1": 0.75,
+      "8K2_vs_8base": 0.125
+    },
+    "righe": {
+      "30MoE_vs_30base": 1.0,
+      "8K1_vs_8base": 0.75,
+      "8K2_vs_8K1": 0.375,
+      "8K2_vs_8base": 0.0625
+    },
+    "schema": {
+      "30MoE_vs_30base": 1.0,
+      "8K1_vs_8base": 0.75,
+      "8K2_vs_8K1": 0.375,
+      "8K2_vs_8base": 0.0625
+    }
+  },
+  "holm_quartine_prima": {
+    "estrazione": {
+      "30MoE_vs_30base": 0.8515625,
+      "8K1_vs_8base": 0.3125,
+      "8K2_vs_8K1": 0.8515625,
+      "8K2_vs_8base": 0.8515625,
+      "8M5_vs_8base": 0.8515625
+    },
+    "righe": {
+      "30MoE_vs_30base": 0.48579794,
+      "8K1_vs_8base": 0.39176941,
+      "8K2_vs_8K1": 0.996917724,
+      "8K2_vs_8base": 0.996917724,
+      "8M5_vs_8base": 0.996917724
+    },
+    "schema": {
+      "30MoE_vs_30base": 1.0,
+      "8K1_vs_8base": 1.0,
+      "8K2_vs_8K1": 1.0,
+      "8K2_vs_8base": 1.0,
+      "8M5_vs_8base": 1.0
+    }
+  },
+  "nativo": {
+    "30MoE_vs_30base": {
+      "blocchi": {
+        "estrazione": {
+          "n_blocchi": 7,
+          "non_nulli": 4,
+          "omettendo_un_blocco_pp": [
+            -12.5,
+            12.5
+          ],
+          "p_segni": 1.0
+        },
+        "schema": {
+          "n_blocchi": 10,
+          "non_nulli": 6,
+          "omettendo_un_blocco_pp": [
+            -11.111111111,
+            11.111111111
+          ],
+          "p_segni": 1.0
+        }
+      },
+      "dopo": 6,
+      "entrambe": 3,
+      "estremi_con_risposte_trattenute_pp": [
+        -40.0,
+        10.0
+      ],
+      "guadagni": 3,
+      "guadagni_da_errore_formato_taglio": [
+        0,
+        3,
+        0
+      ],
+      "n": 10,
+      "nessuna": 1,
+      "p_righe": 1.0,
+      "perdite": 3,
+      "perdite_errore_formato_taglio": [
+        3,
+        0,
+        0
+      ],
+      "prima": 6,
+      "saldo_pp": 0.0,
+      "utilita_errore_meno_uno": -3
+    },
+    "8K1_vs_8base": {
+      "blocchi": {
+        "estrazione": {
+          "n_blocchi": 7,
+          "non_nulli": 3,
+          "omettendo_un_blocco_pp": [
+            -37.5,
+            -22.222222222
+          ],
+          "p_segni": 0.25
+        },
+        "schema": {
+          "n_blocchi": 10,
+          "non_nulli": 5,
+          "omettendo_un_blocco_pp": [
+            -44.444444444,
+            -22.222222222
+          ],
+          "p_segni": 0.375
+        }
+      },
+      "dopo": 4,
+      "entrambe": 3,
+      "estremi_con_risposte_trattenute_pp": [
+        -50.0,
+        10.0
+      ],
+      "guadagni": 1,
+      "guadagni_da_errore_formato_taglio": [
+        0,
+        1,
+        0
+      ],
+      "n": 10,
+      "nessuna": 2,
+      "p_righe": 0.375,
+      "perdite": 4,
+      "perdite_errore_formato_taglio": [
+        0,
+        3,
+        1
+      ],
+      "prima": 7,
+      "saldo_pp": -30.0,
+      "utilita_errore_meno_uno": -3
+    },
+    "8K2_vs_8K1": {
+      "blocchi": {
+        "estrazione": {
+          "n_blocchi": 7,
+          "non_nulli": 3,
+          "omettendo_un_blocco_pp": [
+            -50.0,
+            -25.0
+          ],
+          "p_segni": 0.25
+        },
+        "schema": {
+          "n_blocchi": 10,
+          "non_nulli": 4,
+          "omettendo_un_blocco_pp": [
+            -44.444444444,
+            -33.333333333
+          ],
+          "p_segni": 0.125
+        }
+      },
+      "dopo": 0,
+      "entrambe": 0,
+      "estremi_con_risposte_trattenute_pp": [
+        -80.0,
+        60.0
+      ],
+      "guadagni": 0,
+      "guadagni_da_errore_formato_taglio": [
+        0,
+        0,
+        0
+      ],
+      "n": 10,
+      "nessuna": 6,
+      "p_righe": 0.125,
+      "perdite": 4,
+      "perdite_errore_formato_taglio": [
+        0,
+        4,
+        0
+      ],
+      "prima": 4,
+      "saldo_pp": -40.0,
+      "utilita_errore_meno_uno": -4
+    },
+    "8K2_vs_8base": {
+      "blocchi": {
+        "estrazione": {
+          "n_blocchi": 7,
+          "non_nulli": 6,
+          "omettendo_un_blocco_pp": [
+            -77.777777778,
+            -62.5
+          ],
+          "p_segni": 0.03125
+        },
+        "schema": {
+          "n_blocchi": 10,
+          "non_nulli": 7,
+          "omettendo_un_blocco_pp": [
+            -77.777777778,
+            -66.666666667
+          ],
+          "p_segni": 0.015625
+        }
+      },
+      "dopo": 0,
+      "entrambe": 0,
+      "estremi_con_risposte_trattenute_pp": [
+        -90.0,
+        30.0
+      ],
+      "guadagni": 0,
+      "guadagni_da_errore_formato_taglio": [
+        0,
+        0,
+        0
+      ],
+      "n": 10,
+      "nessuna": 3,
+      "p_righe": 0.015625,
+      "perdite": 7,
+      "perdite_errore_formato_taglio": [
+        0,
+        7,
+        0
+      ],
+      "prima": 7,
+      "saldo_pp": -70.0,
+      "utilita_errore_meno_uno": -7
+    }
+  },
+  "parita": {
+    "preference": {
+      "esatte": 34,
+      "n": 48,
+      "percento": 70.833333333,
+      "perfetti": 2
+    },
+    "reward": {
+      "esatte": 34,
+      "n": 48,
+      "percento": 70.833333333,
+      "perfetti": 2
+    },
+    "sft": {
+      "esatte": 72,
+      "n": 96,
+      "percento": 75.0,
+      "perfetti": 6
+    },
+    "test": {
+      "esatte": 144,
+      "n": 192,
+      "percento": 75.0,
+      "perfetti": 12
+    }
+  },
+  "pilota": {
+    "dpo_vs_sft": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 2,
+          "non_nulli": 2,
+          "omettendo_un_blocco_pp": [
+            -6.25,
+            -2.083333333
+          ],
+          "p_segni": 0.5
+        },
+        "quartetto": {
+          "n_blocchi": 24,
+          "non_nulli": 10,
+          "omettendo_un_blocco_pp": [
+            -5.434782609,
+            -3.260869565
+          ],
+          "p_segni": 0.34375
+        },
+        "testo": {
+          "n_blocchi": 4,
+          "non_nulli": 3,
+          "omettendo_un_blocco_pp": [
+            -5.555555556,
+            -2.777777778
+          ],
+          "p_segni": 0.25
+        }
+      },
+      "dopo": 37,
+      "entrambe": 21,
+      "guadagni": 16,
+      "n": 96,
+      "nessuna": 39,
+      "p_righe": 0.617719317,
+      "perdite": 20,
+      "prima": 41,
+      "saldo_pp": -4.166666667
+    },
+    "rlvr_vs_base": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 2,
+          "non_nulli": 2,
+          "omettendo_un_blocco_pp": [
+            12.5,
+            16.666666667
+          ],
+          "p_segni": 0.5
+        },
+        "quartetto": {
+          "n_blocchi": 24,
+          "non_nulli": 12,
+          "omettendo_un_blocco_pp": [
+            13.043478261,
+            15.217391304
+          ],
+          "p_segni": 0.000488281
+        },
+        "testo": {
+          "n_blocchi": 4,
+          "non_nulli": 4,
+          "omettendo_un_blocco_pp": [
+            12.5,
+            16.666666667
+          ],
+          "p_segni": 0.125
+        }
+      },
+      "dopo": 45,
+      "entrambe": 21,
+      "guadagni": 24,
+      "n": 96,
+      "nessuna": 41,
+      "p_righe": 0.02430651,
+      "perdite": 10,
+      "prima": 31,
+      "saldo_pp": 14.583333333
+    },
+    "rlvr_vs_dpo": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 2,
+          "non_nulli": 2,
+          "omettendo_un_blocco_pp": [
+            -4.166666667,
+            20.833333333
+          ],
+          "p_segni": 1.0
+        },
+        "quartetto": {
+          "n_blocchi": 24,
+          "non_nulli": 19,
+          "omettendo_un_blocco_pp": [
+            6.52173913,
+            9.782608696
+          ],
+          "p_segni": 0.134384155
+        },
+        "testo": {
+          "n_blocchi": 4,
+          "non_nulli": 4,
+          "omettendo_un_blocco_pp": [
+            1.388888889,
+            12.5
+          ],
+          "p_segni": 0.5
+        }
+      },
+      "dopo": 45,
+      "entrambe": 28,
+      "guadagni": 17,
+      "n": 96,
+      "nessuna": 42,
+      "p_righe": 0.168637544,
+      "perdite": 9,
+      "prima": 37,
+      "saldo_pp": 8.333333333
+    },
+    "rlvr_vs_sft": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 2,
+          "non_nulli": 2,
+          "omettendo_un_blocco_pp": [
+            -10.416666667,
+            18.75
+          ],
+          "p_segni": 1.0
+        },
+        "quartetto": {
+          "n_blocchi": 24,
+          "non_nulli": 14,
+          "omettendo_un_blocco_pp": [
+            2.173913043,
+            6.52173913
+          ],
+          "p_segni": 0.509887695
+        },
+        "testo": {
+          "n_blocchi": 4,
+          "non_nulli": 4,
+          "omettendo_un_blocco_pp": [
+            -2.777777778,
+            9.722222222
+          ],
+          "p_segni": 0.75
+        }
+      },
+      "dopo": 45,
+      "entrambe": 25,
+      "guadagni": 20,
+      "n": 96,
+      "nessuna": 35,
+      "p_righe": 0.617719317,
+      "perdite": 16,
+      "prima": 41,
+      "saldo_pp": 4.166666667
+    },
+    "sft_vs_base": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 2,
+          "non_nulli": 2,
+          "omettendo_un_blocco_pp": [
+            -6.25,
+            27.083333333
+          ],
+          "p_segni": 1.0
+        },
+        "quartetto": {
+          "n_blocchi": 24,
+          "non_nulli": 14,
+          "omettendo_un_blocco_pp": [
+            8.695652174,
+            11.956521739
+          ],
+          "p_segni": 0.039672852
+        },
+        "testo": {
+          "n_blocchi": 4,
+          "non_nulli": 4,
+          "omettendo_un_blocco_pp": [
+            2.777777778,
+            16.666666667
+          ],
+          "p_segni": 0.5
+        }
+      },
+      "dopo": 41,
+      "entrambe": 24,
+      "guadagni": 17,
+      "n": 96,
+      "nessuna": 48,
+      "p_righe": 0.063914657,
+      "perdite": 7,
+      "prima": 31,
+      "saldo_pp": 10.416666667
+    }
+  },
+  "pilota_conteggio": 72,
+  "quartine": {
+    "entrambe": {
+      "30MoE_vs_30base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 9,
+            "omettendo_un_blocco_pp": [
+              8.181818182,
+              10.0
+            ],
+            "p_segni": 0.00390625
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 3,
+            "omettendo_un_blocco_pp": [
+              5.555555556,
+              10.185185185
+            ],
+            "p_segni": 0.25
+          }
+        },
+        "dopo": 11,
+        "entrambe": 0,
+        "guadagni": 11,
+        "n": 120,
+        "nessuna": 109,
+        "p_righe": 0.000976562,
+        "perdite": 0,
+        "prima": 0,
+        "saldo_pp": 9.166666667
+      },
+      "8K1_vs_8base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 8,
+            "omettendo_un_blocco_pp": [
+              7.272727273,
+              9.090909091
+            ],
+            "p_segni": 0.0078125
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 3,
+            "omettendo_un_blocco_pp": [
+              1.851851852,
+              11.111111111
+            ],
+            "p_segni": 0.5
+          }
+        },
+        "dopo": 18,
+        "entrambe": 6,
+        "guadagni": 12,
+        "n": 120,
+        "nessuna": 100,
+        "p_righe": 0.012939453,
+        "perdite": 2,
+        "prima": 8,
+        "saldo_pp": 8.333333333
+      },
+      "8K2_vs_8K1": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 6,
+            "omettendo_un_blocco_pp": [
+              -8.181818182,
+              -6.363636364
+            ],
+            "p_segni": 0.03125
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 2,
+            "omettendo_un_blocco_pp": [
+              -8.333333333,
+              -2.777777778
+            ],
+            "p_segni": 0.5
+          }
+        },
+        "dopo": 9,
+        "entrambe": 8,
+        "guadagni": 1,
+        "n": 120,
+        "nessuna": 101,
+        "p_righe": 0.01171875,
+        "perdite": 10,
+        "prima": 18,
+        "saldo_pp": -7.5
+      },
+      "8K2_vs_8base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 7,
+            "omettendo_un_blocco_pp": [
+              0.0,
+              1.818181818
+            ],
+            "p_segni": 1.0
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 3,
+            "omettendo_un_blocco_pp": [
+              -3.703703704,
+              2.777777778
+            ],
+            "p_segni": 1.0
+          }
+        },
+        "dopo": 9,
+        "entrambe": 3,
+        "guadagni": 6,
+        "n": 120,
+        "nessuna": 106,
+        "p_righe": 1.0,
+        "perdite": 5,
+        "prima": 8,
+        "saldo_pp": 0.833333333
+      },
+      "8M5_vs_8base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 5,
+            "omettendo_un_blocco_pp": [
+              0.0,
+              2.727272727
+            ],
+            "p_segni": 0.75
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 3,
+            "omettendo_un_blocco_pp": [
+              -0.925925926,
+              3.703703704
+            ],
+            "p_segni": 0.75
+          }
+        },
+        "dopo": 10,
+        "entrambe": 6,
+        "guadagni": 4,
+        "n": 120,
+        "nessuna": 108,
+        "p_righe": 0.6875,
+        "perdite": 2,
+        "prima": 8,
+        "saldo_pp": 1.666666667
+      }
+    },
+    "prima": {
+      "30MoE_vs_30base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 10,
+            "omettendo_un_blocco_pp": [
+              4.545454545,
+              10.0
+            ],
+            "p_segni": 0.212890625
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 8,
+            "omettendo_un_blocco_pp": [
+              3.703703704,
+              11.111111111
+            ],
+            "p_segni": 0.2578125
+          }
+        },
+        "dopo": 44,
+        "entrambe": 22,
+        "guadagni": 22,
+        "n": 120,
+        "nessuna": 64,
+        "p_righe": 0.121449485,
+        "perdite": 12,
+        "prima": 34,
+        "saldo_pp": 8.333333333
+      },
+      "8K1_vs_8base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 5,
+            "omettendo_un_blocco_pp": [
+              5.454545455,
+              8.181818182
+            ],
+            "p_segni": 0.0625
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 7,
+            "omettendo_un_blocco_pp": [
+              2.777777778,
+              10.185185185
+            ],
+            "p_segni": 0.34375
+          }
+        },
+        "dopo": 47,
+        "entrambe": 32,
+        "guadagni": 15,
+        "n": 120,
+        "nessuna": 67,
+        "p_righe": 0.078353882,
+        "perdite": 6,
+        "prima": 38,
+        "saldo_pp": 7.5
+      },
+      "8K2_vs_8K1": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 7,
+            "omettendo_un_blocco_pp": [
+              -4.545454545,
+              -1.818181818
+            ],
+            "p_segni": 0.46875
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 9,
+            "omettendo_un_blocco_pp": [
+              -6.481481481,
+              0.925925926
+            ],
+            "p_segni": 0.71484375
+          }
+        },
+        "dopo": 43,
+        "entrambe": 28,
+        "guadagni": 15,
+        "n": 120,
+        "nessuna": 58,
+        "p_righe": 0.607591361,
+        "perdite": 19,
+        "prima": 47,
+        "saldo_pp": -3.333333333
+      },
+      "8K2_vs_8base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 8,
+            "omettendo_un_blocco_pp": [
+              2.727272727,
+              5.454545455
+            ],
+            "p_segni": 0.234375
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 5,
+            "omettendo_un_blocco_pp": [
+              -1.851851852,
+              7.407407407
+            ],
+            "p_segni": 0.75
+          }
+        },
+        "dopo": 43,
+        "entrambe": 26,
+        "guadagni": 17,
+        "n": 120,
+        "nessuna": 65,
+        "p_righe": 0.45825832,
+        "perdite": 12,
+        "prima": 38,
+        "saldo_pp": 4.166666667
+      },
+      "8M5_vs_8base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 7,
+            "omettendo_un_blocco_pp": [
+              1.818181818,
+              5.454545455
+            ],
+            "p_segni": 0.34375
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 5,
+            "omettendo_un_blocco_pp": [
+              1.851851852,
+              5.555555556
+            ],
+            "p_segni": 0.375
+          }
+        },
+        "dopo": 43,
+        "entrambe": 32,
+        "guadagni": 11,
+        "n": 120,
+        "nessuna": 71,
+        "p_righe": 0.332305908,
+        "perdite": 6,
+        "prima": 38,
+        "saldo_pp": 4.166666667
+      }
+    },
+    "rotazione": {
+      "30MoE_vs_30base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 9,
+            "omettendo_un_blocco_pp": [
+              3.636363636,
+              6.363636364
+            ],
+            "p_segni": 0.1484375
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 8,
+            "omettendo_un_blocco_pp": [
+              0.925925926,
+              6.481481481
+            ],
+            "p_segni": 0.5
+          }
+        },
+        "dopo": 33,
+        "entrambe": 15,
+        "guadagni": 18,
+        "n": 120,
+        "nessuna": 75,
+        "p_righe": 0.361594608,
+        "perdite": 12,
+        "prima": 27,
+        "saldo_pp": 5.0
+      },
+      "8K1_vs_8base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 12,
+            "omettendo_un_blocco_pp": [
+              5.454545455,
+              9.090909091
+            ],
+            "p_segni": 0.091796875
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 6,
+            "omettendo_un_blocco_pp": [
+              0.925925926,
+              9.259259259
+            ],
+            "p_segni": 0.5
+          }
+        },
+        "dopo": 43,
+        "entrambe": 28,
+        "guadagni": 15,
+        "n": 120,
+        "nessuna": 71,
+        "p_righe": 0.078353882,
+        "perdite": 6,
+        "prima": 34,
+        "saldo_pp": 7.5
+      },
+      "8K2_vs_8K1": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 10,
+            "omettendo_un_blocco_pp": [
+              -6.363636364,
+              -3.636363636
+            ],
+            "p_segni": 0.216796875
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 6,
+            "omettendo_un_blocco_pp": [
+              -7.407407407,
+              -0.925925926
+            ],
+            "p_segni": 0.5
+          }
+        },
+        "dopo": 37,
+        "entrambe": 26,
+        "guadagni": 11,
+        "n": 120,
+        "nessuna": 66,
+        "p_righe": 0.344928451,
+        "perdite": 17,
+        "prima": 43,
+        "saldo_pp": -5.0
+      },
+      "8K2_vs_8base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 10,
+            "omettendo_un_blocco_pp": [
+              0.909090909,
+              4.545454545
+            ],
+            "p_segni": 0.697265625
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 6,
+            "omettendo_un_blocco_pp": [
+              -0.925925926,
+              4.62962963
+            ],
+            "p_segni": 0.75
+          }
+        },
+        "dopo": 37,
+        "entrambe": 22,
+        "guadagni": 15,
+        "n": 120,
+        "nessuna": 71,
+        "p_righe": 0.701108038,
+        "perdite": 12,
+        "prima": 34,
+        "saldo_pp": 2.5
+      },
+      "8M5_vs_8base": {
+        "blocchi": {
+          "estrazione": {
+            "n_blocchi": 12,
+            "non_nulli": 8,
+            "omettendo_un_blocco_pp": [
+              0.909090909,
+              4.545454545
+            ],
+            "p_segni": 0.640625
+          },
+          "schema": {
+            "n_blocchi": 10,
+            "non_nulli": 5,
+            "omettendo_un_blocco_pp": [
+              0.0,
+              4.62962963
+            ],
+            "p_segni": 0.6875
+          }
+        },
+        "dopo": 37,
+        "entrambe": 28,
+        "guadagni": 9,
+        "n": 120,
+        "nessuna": 77,
+        "p_righe": 0.60723877,
+        "perdite": 6,
+        "prima": 34,
+        "saldo_pp": 2.5
+      }
+    }
+  },
+  "tre_fasi": {
+    "control_vs_sft": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 4,
+          "non_nulli": 3,
+          "omettendo_un_blocco_pp": [
+            0.0,
+            2.777777778
+          ],
+          "p_segni": 0.75
+        },
+        "testo": {
+          "n_blocchi": 8,
+          "non_nulli": 8,
+          "omettendo_un_blocco_pp": [
+            0.0,
+            2.976190476
+          ],
+          "p_segni": 0.703125
+        }
+      },
+      "dopo": 64,
+      "entrambe": 35,
+      "guadagni": 29,
+      "limiti_perdite_poi_guadagni": {
+        "assenza_conflitto": [
+          [
+            4,
+            16
+          ],
+          [
+            7,
+            19
+          ]
+        ],
+        "per_classe": [
+          [
+            [
+              8,
+              22
+            ],
+            [
+              0,
+              14
+            ]
+          ],
+          [
+            [
+              0,
+              14
+            ],
+            [
+              8,
+              22
+            ]
+          ],
+          [
+            [
+              4,
+              10
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          [
+            [
+              0,
+              6
+            ],
+            [
+              7,
+              13
+            ]
+          ]
+        ],
+        "segno": [
+          [
+            10,
+            22
+          ],
+          [
+            10,
+            22
+          ]
+        ]
+      },
+      "n": 192,
+      "nessuna": 102,
+      "p_righe": 0.78770619,
+      "perdite": 26,
+      "prima": 61,
+      "saldo_pp": 1.5625
+    },
+    "dpo_vs_sft": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 4,
+          "non_nulli": 4,
+          "omettendo_un_blocco_pp": [
+            -5.555555556,
+            -1.388888889
+          ],
+          "p_segni": 0.5
+        },
+        "testo": {
+          "n_blocchi": 8,
+          "non_nulli": 7,
+          "omettendo_un_blocco_pp": [
+            -4.761904762,
+            -1.785714286
+          ],
+          "p_segni": 0.265625
+        }
+      },
+      "dopo": 55,
+      "entrambe": 23,
+      "guadagni": 32,
+      "limiti_perdite_poi_guadagni": {
+        "assenza_conflitto": [
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            32
+          ]
+        ],
+        "per_classe": [
+          [
+            [
+              20,
+              26
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              18
+            ],
+            [
+              0,
+              16
+            ]
+          ],
+          [
+            [
+              0,
+              10
+            ],
+            [
+              4,
+              14
+            ]
+          ],
+          [
+            [
+              0,
+              6
+            ],
+            [
+              12,
+              18
+            ]
+          ]
+        ],
+        "segno": [
+          [
+            22,
+            38
+          ],
+          [
+            0,
+            16
+          ]
+        ]
+      },
+      "n": 192,
+      "nessuna": 99,
+      "p_righe": 0.550412512,
+      "perdite": 38,
+      "prima": 61,
+      "saldo_pp": -3.125
+    },
+    "dpo_vs_sft2": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 4,
+          "non_nulli": 3,
+          "omettendo_un_blocco_pp": [
+            -3.472222222,
+            -1.388888889
+          ],
+          "p_segni": 0.25
+        },
+        "testo": {
+          "n_blocchi": 8,
+          "non_nulli": 6,
+          "omettendo_un_blocco_pp": [
+            -4.166666667,
+            -1.19047619
+          ],
+          "p_segni": 0.4375
+        }
+      },
+      "dopo": 55,
+      "entrambe": 35,
+      "guadagni": 20,
+      "limiti_perdite_poi_guadagni": {
+        "assenza_conflitto": [
+          [
+            0,
+            5
+          ],
+          [
+            15,
+            20
+          ]
+        ],
+        "per_classe": [
+          [
+            [
+              16,
+              21
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              9
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              12,
+              17
+            ]
+          ]
+        ],
+        "segno": [
+          [
+            20,
+            25
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      },
+      "n": 192,
+      "nessuna": 112,
+      "p_righe": 0.55148433,
+      "perdite": 25,
+      "prima": 60,
+      "saldo_pp": -2.604166667
+    },
+    "rlvr_vs_base": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 4,
+          "non_nulli": 3,
+          "omettendo_un_blocco_pp": [
+            2.083333333,
+            9.027777778
+          ],
+          "p_segni": 0.5
+        },
+        "testo": {
+          "n_blocchi": 8,
+          "non_nulli": 8,
+          "omettendo_un_blocco_pp": [
+            2.380952381,
+            7.142857143
+          ],
+          "p_segni": 0.2890625
+        }
+      },
+      "dopo": 59,
+      "entrambe": 16,
+      "guadagni": 43,
+      "limiti_perdite_poi_guadagni": {
+        "assenza_conflitto": [
+          [
+            19,
+            32
+          ],
+          [
+            13,
+            26
+          ]
+        ],
+        "per_classe": [
+          [
+            [
+              1,
+              12
+            ],
+            [
+              0,
+              11
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              17,
+              19
+            ]
+          ],
+          [
+            [
+              5,
+              14
+            ],
+            [
+              0,
+              9
+            ]
+          ],
+          [
+            [
+              5,
+              21
+            ],
+            [
+              4,
+              20
+            ]
+          ]
+        ],
+        "segno": [
+          [
+            1,
+            14
+          ],
+          [
+            17,
+            30
+          ]
+        ]
+      },
+      "n": 192,
+      "nessuna": 100,
+      "p_righe": 0.30187249,
+      "perdite": 33,
+      "prima": 49,
+      "saldo_pp": 5.208333333
+    },
+    "rlvr_vs_control": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 4,
+          "non_nulli": 4,
+          "omettendo_un_blocco_pp": [
+            -5.555555556,
+            -1.388888889
+          ],
+          "p_segni": 0.625
+        },
+        "testo": {
+          "n_blocchi": 8,
+          "non_nulli": 7,
+          "omettendo_un_blocco_pp": [
+            -4.166666667,
+            -1.785714286
+          ],
+          "p_segni": 0.375
+        }
+      },
+      "criteri": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "dopo": 59,
+      "effetto_it_en": [
+        -3,
+        -2
+      ],
+      "entrambe": 45,
+      "guadagni": 14,
+      "limiti_perdite_poi_guadagni": {
+        "assenza_conflitto": [
+          [
+            0,
+            4
+          ],
+          [
+            10,
+            14
+          ]
+        ],
+        "per_classe": [
+          [
+            [
+              7,
+              11
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              8,
+              12
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              7,
+              11
+            ]
+          ]
+        ],
+        "segno": [
+          [
+            15,
+            19
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      "limiti_quartetti_meglio_peggio_pari": [
+        [
+          5,
+          7
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "n": 192,
+      "nessuna": 114,
+      "p_righe": 0.486850242,
+      "perdite": 19,
+      "prima": 64,
+      "saldo_pp": -2.604166667
+    },
+    "rlvr_vs_dpo": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 4,
+          "non_nulli": 2,
+          "omettendo_un_blocco_pp": [
+            -1.388888889,
+            4.166666667
+          ],
+          "p_segni": 1.0
+        },
+        "testo": {
+          "n_blocchi": 8,
+          "non_nulli": 3,
+          "omettendo_un_blocco_pp": [
+            -0.595238095,
+            3.571428571
+          ],
+          "p_segni": 0.75
+        }
+      },
+      "dopo": 59,
+      "entrambe": 41,
+      "guadagni": 18,
+      "limiti_perdite_poi_guadagni": {
+        "assenza_conflitto": [
+          [
+            5,
+            14
+          ],
+          [
+            2,
+            11
+          ]
+        ],
+        "per_classe": [
+          [
+            [
+              0,
+              6
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          [
+            [
+              0,
+              9
+            ],
+            [
+              2,
+              11
+            ]
+          ],
+          [
+            [
+              5,
+              14
+            ],
+            [
+              0,
+              9
+            ]
+          ],
+          [
+            [
+              0,
+              9
+            ],
+            [
+              2,
+              11
+            ]
+          ]
+        ],
+        "segno": [
+          [
+            0,
+            9
+          ],
+          [
+            7,
+            16
+          ]
+        ]
+      },
+      "n": 192,
+      "nessuna": 119,
+      "p_righe": 0.596614896,
+      "perdite": 14,
+      "prima": 55,
+      "saldo_pp": 2.083333333
+    },
+    "rlvr_vs_sft": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 4,
+          "non_nulli": 3,
+          "omettendo_un_blocco_pp": [
+            -4.166666667,
+            1.388888889
+          ],
+          "p_segni": 1.0
+        },
+        "testo": {
+          "n_blocchi": 8,
+          "non_nulli": 5,
+          "omettendo_un_blocco_pp": [
+            -3.571428571,
+            0.595238095
+          ],
+          "p_segni": 0.8125
+        }
+      },
+      "dopo": 59,
+      "entrambe": 27,
+      "guadagni": 32,
+      "limiti_perdite_poi_guadagni": {
+        "assenza_conflitto": [
+          [
+            1,
+            16
+          ],
+          [
+            14,
+            29
+          ]
+        ],
+        "per_classe": [
+          [
+            [
+              15,
+              26
+            ],
+            [
+              0,
+              11
+            ]
+          ],
+          [
+            [
+              0,
+              18
+            ],
+            [
+              0,
+              18
+            ]
+          ],
+          [
+            [
+              1,
+              10
+            ],
+            [
+              0,
+              9
+            ]
+          ],
+          [
+            [
+              0,
+              6
+            ],
+            [
+              14,
+              20
+            ]
+          ]
+        ],
+        "segno": [
+          [
+            18,
+            33
+          ],
+          [
+            3,
+            18
+          ]
+        ]
+      },
+      "n": 192,
+      "nessuna": 99,
+      "p_righe": 0.9021585,
+      "perdite": 34,
+      "prima": 61,
+      "saldo_pp": -1.041666667
+    },
+    "sft_vs_base": {
+      "blocchi": {
+        "coppia_testi": {
+          "n_blocchi": 4,
+          "non_nulli": 3,
+          "omettendo_un_blocco_pp": [
+            2.777777778,
+            8.333333333
+          ],
+          "p_segni": 0.25
+        },
+        "testo": {
+          "n_blocchi": 8,
+          "non_nulli": 8,
+          "omettendo_un_blocco_pp": [
+            4.761904762,
+            7.738095238
+          ],
+          "p_segni": 0.1015625
+        }
+      },
+      "dopo": 61,
+      "entrambe": 16,
+      "guadagni": 45,
+      "limiti_perdite_poi_guadagni": {
+        "assenza_conflitto": [
+          [
+            19,
+            33
+          ],
+          [
+            0,
+            14
+          ]
+        ],
+        "per_classe": [
+          [
+            [
+              0,
+              12
+            ],
+            [
+              14,
+              26
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              17,
+              19
+            ]
+          ],
+          [
+            [
+              4,
+              14
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          [
+            [
+              15,
+              21
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        ],
+        "segno": [
+          [
+            0,
+            14
+          ],
+          [
+            31,
+            45
+          ]
+        ]
+      },
+      "n": 192,
+      "nessuna": 98,
+      "p_righe": 0.21268282,
+      "perdite": 33,
+      "prima": 49,
+      "saldo_pp": 6.25
+    }
+  }
+}

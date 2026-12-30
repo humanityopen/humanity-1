@@ -1,0 +1,780 @@
+{
+  "comparisons": [
+    {
+      "left": "L4-Q8",
+      "right": "A40-Q8",
+      "same": {
+        "data_sha256": true,
+        "final_sha256": false,
+        "first_update_sha256": false,
+        "grad": false,
+        "initial_sha256": false,
+        "loss": false
+      }
+    },
+    {
+      "left": "L4-Q8",
+      "right": "A80-Q8",
+      "same": {
+        "data_sha256": true,
+        "final_sha256": false,
+        "first_update_sha256": false,
+        "grad": false,
+        "initial_sha256": false,
+        "loss": false
+      }
+    },
+    {
+      "left": "L4-Q8L",
+      "right": "A40-Q8L",
+      "same": {
+        "data_sha256": true,
+        "final_sha256": false,
+        "first_update_sha256": false,
+        "grad": false,
+        "initial_sha256": false,
+        "loss": false
+      }
+    },
+    {
+      "left": "L4-Q8L",
+      "right": "A80-Q8L",
+      "same": {
+        "data_sha256": true,
+        "final_sha256": false,
+        "first_update_sha256": false,
+        "grad": false,
+        "initial_sha256": false,
+        "loss": false
+      }
+    },
+    {
+      "left": "A40-Q8",
+      "right": "A80-Q8",
+      "same": {
+        "data_sha256": true,
+        "final_sha256": true,
+        "first_update_sha256": true,
+        "grad": true,
+        "initial_sha256": true,
+        "loss": true
+      }
+    },
+    {
+      "left": "A40-Q8L",
+      "right": "A40-Q8M",
+      "same": {
+        "data_sha256": true,
+        "final_sha256": false,
+        "first_update_sha256": false,
+        "grad": false,
+        "initial_sha256": true,
+        "loss": false
+      }
+    },
+    {
+      "left": "A40-Q8L",
+      "right": "A80-Q8L",
+      "same": {
+        "data_sha256": true,
+        "final_sha256": true,
+        "first_update_sha256": true,
+        "grad": true,
+        "initial_sha256": true,
+        "loss": true
+      }
+    },
+    {
+      "left": "A40-Q8M",
+      "right": "A80-Q8M",
+      "same": {
+        "data_sha256": true,
+        "final_sha256": true,
+        "first_update_sha256": true,
+        "grad": true,
+        "initial_sha256": true,
+        "loss": true
+      }
+    },
+    {
+      "left": "A80-Q8L",
+      "right": "A80-Q8M",
+      "same": {
+        "data_sha256": true,
+        "final_sha256": false,
+        "first_update_sha256": false,
+        "grad": false,
+        "initial_sha256": true,
+        "loss": false
+      }
+    }
+  ],
+  "configurations": 10,
+  "measured_steps": 100,
+  "measured_timings_s": 300.1515833,
+  "q8l_break_even_sensitivity": [
+    15.39019596,
+    15.49169376,
+    15.24736178,
+    15.34866722
+  ],
+  "ratios": {
+    "A40-Q8/A80-Q8": {
+      "positive_break_even_steps": 85.46149224,
+      "rate_for_parity_if_second_fixed": 13.50886814,
+      "reported_window_ratio": 0.51455555,
+      "throughput_per_ccu_ratio": 1.4086411,
+      "time_throughput_ratio": 1.03121131
+    },
+    "A40-Q8L/A80-Q8L": {
+      "positive_break_even_steps": null,
+      "rate_for_parity_if_second_fixed": 12.28793125,
+      "reported_window_ratio": 1.31806803,
+      "throughput_per_ccu_ratio": 1.28132755,
+      "time_throughput_ratio": 0.93801002
+    },
+    "A40-Q8L/L4-Q8L": {
+      "positive_break_even_steps": 15.36956732,
+      "rate_for_parity_if_second_fixed": 10.47164923,
+      "reported_window_ratio": 0.90763333,
+      "throughput_per_ccu_ratio": 1.09193423,
+      "time_throughput_ratio": 3.83576895
+    },
+    "A40-Q8M/A40-Q8L": {
+      "positive_break_even_steps": null,
+      "rate_for_parity_if_second_fixed": 10.55584996,
+      "reported_window_ratio": 1.08538721,
+      "throughput_per_ccu_ratio": 1.10071428,
+      "time_throughput_ratio": 1.10071428
+    },
+    "A40-Q8M/A80-Q8M": {
+      "positive_break_even_steps": null,
+      "rate_for_parity_if_second_fixed": 12.13079382,
+      "reported_window_ratio": 1.31292522,
+      "throughput_per_ccu_ratio": 1.264942,
+      "time_throughput_ratio": 0.9260148
+    },
+    "A80-Q8L/L4-Q8L": {
+      "positive_break_even_steps": null,
+      "rate_for_parity_if_second_fixed": 11.16368591,
+      "reported_window_ratio": 0.68860886,
+      "throughput_per_ccu_ratio": 0.85218976,
+      "time_throughput_ratio": 4.08926224
+    },
+    "A80-Q8M/A80-Q8L": {
+      "positive_break_even_steps": null,
+      "rate_for_parity_if_second_fixed": 14.60613964,
+      "reported_window_ratio": 1.08963874,
+      "throughput_per_ccu_ratio": 1.11497249,
+      "time_throughput_ratio": 1.11497249
+    },
+    "L4-Q8/A40-Q8": {
+      "positive_break_even_steps": null,
+      "rate_for_parity_if_second_fixed": 4.16660787,
+      "reported_window_ratio": 2.89092012,
+      "throughput_per_ccu_ratio": 1.52622999,
+      "time_throughput_ratio": 0.43447423
+    },
+    "L4-Q8/A80-Q8": {
+      "positive_break_even_steps": null,
+      "rate_for_parity_if_second_fixed": 5.86925509,
+      "reported_window_ratio": 1.48753899,
+      "throughput_per_ccu_ratio": 2.14991029,
+      "time_throughput_ratio": 0.44803474
+    }
+  },
+  "receipts": 20,
+  "summaries": {
+    "A40-Q8": {
+      "average_fixed_ccu": 0.09735846,
+      "average_step_ccu": 0.00155199,
+      "avg_fixed_s": 36.54749197,
+      "avg_load_s": 33.39926485,
+      "capacity_gib": 39.49353027,
+      "case": "Q8",
+      "cv_step_pct": 1.27473148,
+      "download_marked": [
+        true,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "745132e7579b7151d59a67cd74c0c8e103955d5c4080dd21eceeaf01f710f16c",
+        "final_sha256": "44759cdd83667701bc16fe14364d7fe8a10dc070709f5659fd37d98df9bdf504",
+        "first_update_sha256": "710892e3af90bdbb770ec312777f6baaf10b74a27f7f58cf3e92d5eaa4e60655",
+        "initial_sha256": "2e4d96a2e2e545cf48b3cb6d2ae858e1daf030a76a1ef65f84375de1a2280a51"
+      },
+      "first_s": [
+        2.6655393,
+        1.23255429
+      ],
+      "gpu": "A40",
+      "load_s": [
+        59.74123712,
+        7.05729258
+      ],
+      "max_alloc_gib": 18.30721807,
+      "max_reserved_gib": 18.4296875,
+      "max_s": 0.59236634,
+      "mean_s": 0.58260207,
+      "median_s": 0.58528491,
+      "min_s": 0.5700469,
+      "padded": 10240,
+      "per_ccu": 82474.90779716,
+      "per_ccu_by_run": [
+        81808.98658692,
+        83151.75911106
+      ],
+      "processed": 10180,
+      "processed_s": 1747.33329939,
+      "rate": 9.59,
+      "reported_per_ccu": 6088.37309575,
+      "reported_seconds": 78.92100465,
+      "seconds": 5.82602072,
+      "spread_pct": 1.62799037,
+      "steps": 10,
+      "sums": 160,
+      "sums_per_ccu": 10309.36347464,
+      "tracked_ccu_per_short_run": 0.10511839,
+      "unreserved_margin_gib": 21.06384277,
+      "valid": 1280,
+      "valid_per_step": 128,
+      "valid_s": 219.70399049,
+      "warm_s": [
+        1.22407876,
+        1.17428188
+      ]
+    },
+    "A40-Q8L": {
+      "average_fixed_ccu": 0.04524284,
+      "average_step_ccu": 0.00850266,
+      "avg_fixed_s": 16.98375669,
+      "avg_load_s": 6.50457035,
+      "capacity_gib": 39.49353027,
+      "case": "Q8L",
+      "cv_step_pct": 0.04881605,
+      "download_marked": [
+        false,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "8962d6852d02ee4a9697bb2082a0171448b1f42d652f1021ce5469a15d742607",
+        "final_sha256": "882e77eb60ef718bd3ded79d07d8548e50f7709b47a9f2d4e733b414f6fc754b",
+        "first_update_sha256": "2f25ef61b58763bfa9d9d10a02ee8a4d5024d11985ef29cc46119fa2a3412705",
+        "initial_sha256": "2e4d96a2e2e545cf48b3cb6d2ae858e1daf030a76a1ef65f84375de1a2280a51"
+      },
+      "first_s": [
+        3.83436269,
+        3.81908564
+      ],
+      "gpu": "A40",
+      "load_s": [
+        6.5406798,
+        6.46846091
+      ],
+      "max_alloc_gib": 20.64745569,
+      "max_reserved_gib": 20.9765625,
+      "max_s": 3.19408747,
+      "mean_s": 3.19182414,
+      "median_s": 3.19149758,
+      "min_s": 3.18903143,
+      "padded": 81920,
+      "per_ccu": 481731.32357651,
+      "per_ccu_by_run": [
+        481883.2877596,
+        481579.45520844
+      ],
+      "processed": 80080,
+      "processed_s": 2508.91015435,
+      "rate": 9.59,
+      "reported_per_ccu": 233373.91719076,
+      "reported_seconds": 65.8857548,
+      "seconds": 31.91824142,
+      "spread_pct": 0.06307095,
+      "steps": 10,
+      "sums": 2560,
+      "sums_per_ccu": 30108.20772353,
+      "tracked_ccu_per_short_run": 0.08775617,
+      "unreserved_margin_gib": 18.51696777,
+      "valid": 40960,
+      "valid_per_step": 4096,
+      "valid_s": 1283.27872031,
+      "warm_s": [
+        6.645155,
+        6.65976934
+      ]
+    },
+    "A40-Q8M": {
+      "average_fixed_ccu": 0.04222901,
+      "average_step_ccu": 0.00772468,
+      "avg_fixed_s": 15.85239061,
+      "avg_load_s": 6.49204354,
+      "capacity_gib": 39.49353027,
+      "case": "Q8M",
+      "cv_step_pct": 0.07313728,
+      "download_marked": [
+        false,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "8962d6852d02ee4a9697bb2082a0171448b1f42d652f1021ce5469a15d742607",
+        "final_sha256": "3e171c5689a4b8e86fff34bf17b02af2400250a643236f25d86d59193b9d2f08",
+        "first_update_sha256": "8a2b3afbc8673a470efaf1d0fe072e61cc535720d6325e7addc60e0ffc925983",
+        "initial_sha256": "2e4d96a2e2e545cf48b3cb6d2ae858e1daf030a76a1ef65f84375de1a2280a51"
+      },
+      "first_s": [
+        3.48603695,
+        3.50172549
+      ],
+      "gpu": "A40",
+      "load_s": [
+        6.46394686,
+        6.52014023
+      ],
+      "max_alloc_gib": 27.85963678,
+      "max_reserved_gib": 30.82617188,
+      "max_s": 2.90296813,
+      "mean_s": 2.89977535,
+      "median_s": 2.89963556,
+      "min_s": 2.89698988,
+      "padded": 81920,
+      "per_ccu": 530248.54764053,
+      "per_ccu_by_run": [
+        530104.33688428,
+        530392.83688096
+      ],
+      "processed": 80080,
+      "processed_s": 2761.59323755,
+      "rate": 9.59,
+      "reported_per_ccu": 253301.06483115,
+      "reported_seconds": 60.70253473,
+      "seconds": 28.99775351,
+      "spread_pct": 0.05440844,
+      "steps": 10,
+      "sums": 2560,
+      "sums_per_ccu": 33140.53422753,
+      "tracked_ccu_per_short_run": 0.0808524,
+      "unreserved_margin_gib": 8.6673584,
+      "valid": 40960,
+      "valid_per_step": 4096,
+      "valid_s": 1412.52321441,
+      "warm_s": [
+        5.8684482,
+        5.86448349
+      ]
+    },
+    "A80-Q30": {
+      "average_fixed_ccu": 0.12006282,
+      "average_step_ccu": 0.00604012,
+      "avg_fixed_s": 32.99436357,
+      "avg_load_s": 27.35731964,
+      "capacity_gib": 79.25073242,
+      "case": "Q30",
+      "cv_step_pct": 1.27021929,
+      "download_marked": [
+        false,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "745132e7579b7151d59a67cd74c0c8e103955d5c4080dd21eceeaf01f710f16c",
+        "final_sha256": "e30f48bb96110ed2d028789c7559e69f4d2a226f7ca65489995d1839877c31ee",
+        "first_update_sha256": "57933e1ee861d44dfcf35e9417fcbd44dbc0862bebfed151f1876840cd3320b0",
+        "initial_sha256": "09f79d1a871d0b9e0cd13163644b98c95810a543cccca737ea0a0c5f1f2b2590"
+      },
+      "first_s": [
+        2.44365986,
+        2.19992666
+      ],
+      "gpu": "A80",
+      "load_s": [
+        26.39375679,
+        28.32088248
+      ],
+      "max_alloc_gib": 59.22219276,
+      "max_reserved_gib": 59.453125,
+      "max_s": 1.69661652,
+      "mean_s": 1.65988056,
+      "median_s": 1.659013,
+      "min_s": 1.63023417,
+      "padded": 10240,
+      "per_ccu": 21191.62875932,
+      "per_ccu_by_run": [
+        21157.44125543,
+        21225.92692659
+      ],
+      "processed": 10180,
+      "processed_s": 613.29714151,
+      "rate": 13.1,
+      "reported_per_ccu": 4259.18675252,
+      "reported_seconds": 82.5875327,
+      "seconds": 16.59880556,
+      "spread_pct": 0.32317239,
+      "steps": 10,
+      "sums": 160,
+      "sums_per_ccu": 2648.95359491,
+      "tracked_ccu_per_short_run": 0.15026343,
+      "unreserved_margin_gib": 19.79760742,
+      "valid": 1280,
+      "valid_per_step": 128,
+      "valid_s": 77.11398243,
+      "warm_s": [
+        3.32546509,
+        3.30503626
+      ]
+    },
+    "A80-Q30L": {
+      "average_fixed_ccu": 0.11653656,
+      "average_step_ccu": 0.00661207,
+      "avg_fixed_s": 32.02531515,
+      "avg_load_s": 26.0925149,
+      "capacity_gib": 79.25073242,
+      "case": "Q30L",
+      "cv_step_pct": 0.76847106,
+      "download_marked": [
+        false,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "3a917e161e0cf0f3145801dcf31479b764b74c3438df586cca6248dc21952916",
+        "final_sha256": "30a99700d6e38fbef9ad08b626f57b16fdf4a26c432cb25c9fd67d326e5a002d",
+        "first_update_sha256": "f20bb86ba670884b479fb9992475b7a439b91ce056fff870bd70731129b8a5e8",
+        "initial_sha256": "09f79d1a871d0b9e0cd13163644b98c95810a543cccca737ea0a0c5f1f2b2590"
+      },
+      "first_s": [
+        2.37269432,
+        2.33843779
+      ],
+      "gpu": "A80",
+      "load_s": [
+        26.18014644,
+        26.00488335
+      ],
+      "max_alloc_gib": 62.09003592,
+      "max_reserved_gib": 62.9140625,
+      "max_s": 1.83647809,
+      "mean_s": 1.81705668,
+      "median_s": 1.81132487,
+      "min_s": 1.7980008,
+      "padded": 30720,
+      "per_ccu": 237142.16969197,
+      "per_ccu_by_run": [
+        236450.54915331,
+        237837.84809578
+      ],
+      "processed": 30220,
+      "processed_s": 1663.12918831,
+      "rate": 13.1,
+      "reported_per_ccu": 52407.50300714,
+      "reported_seconds": 82.22119709,
+      "seconds": 18.17056679,
+      "spread_pct": 0.58500227,
+      "steps": 10,
+      "sums": 980,
+      "sums_per_ccu": 14821.38560575,
+      "tracked_ccu_per_short_run": 0.1495969,
+      "unreserved_margin_gib": 16.33666992,
+      "valid": 15680,
+      "valid_per_step": 1568,
+      "valid_s": 862.93400638,
+      "warm_s": [
+        3.56394875,
+        3.59051964
+      ]
+    },
+    "A80-Q8": {
+      "average_fixed_ccu": 0.04315829,
+      "average_step_ccu": 0.00218619,
+      "avg_fixed_s": 11.86029289,
+      "avg_load_s": 8.52368899,
+      "capacity_gib": 79.25073242,
+      "case": "Q8",
+      "cv_step_pct": 2.61530072,
+      "download_marked": [
+        false,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "745132e7579b7151d59a67cd74c0c8e103955d5c4080dd21eceeaf01f710f16c",
+        "final_sha256": "44759cdd83667701bc16fe14364d7fe8a10dc070709f5659fd37d98df9bdf504",
+        "first_update_sha256": "710892e3af90bdbb770ec312777f6baaf10b74a27f7f58cf3e92d5eaa4e60655",
+        "initial_sha256": "2e4d96a2e2e545cf48b3cb6d2ae858e1daf030a76a1ef65f84375de1a2280a51"
+      },
+      "first_s": [
+        2.83503304,
+        1.34373068
+      ],
+      "gpu": "A80",
+      "load_s": [
+        9.35297332,
+        7.69440466
+      ],
+      "max_alloc_gib": 18.30721807,
+      "max_reserved_gib": 18.4296875,
+      "max_s": 0.62893568,
+      "mean_s": 0.60078584,
+      "median_s": 0.5969378,
+      "min_s": 0.58401402,
+      "padded": 10240,
+      "per_ccu": 58549.26980953,
+      "per_ccu_by_run": [
+        59844.92510482,
+        57308.52804738
+      ],
+      "processed": 10180,
+      "processed_s": 1694.44737918,
+      "rate": 13.1,
+      "reported_per_ccu": 11832.29510983,
+      "reported_seconds": 29.72844422,
+      "seconds": 6.00785845,
+      "spread_pct": 4.33004233,
+      "steps": 10,
+      "sums": 160,
+      "sums_per_ccu": 7318.65872619,
+      "tracked_ccu_per_short_run": 0.05408925,
+      "unreserved_margin_gib": 60.82104492,
+      "valid": 1280,
+      "valid_per_step": 128,
+      "valid_s": 213.05428736,
+      "warm_s": [
+        1.24328955,
+        1.25115452
+      ]
+    },
+    "A80-Q8L": {
+      "average_fixed_ccu": 0.0611951,
+      "average_step_ccu": 0.0108947,
+      "avg_fixed_s": 16.81697453,
+      "avg_load_s": 6.8755495,
+      "capacity_gib": 79.25073242,
+      "case": "Q8L",
+      "cv_step_pct": 0.13791362,
+      "download_marked": [
+        false,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "8962d6852d02ee4a9697bb2082a0171448b1f42d652f1021ce5469a15d742607",
+        "final_sha256": "882e77eb60ef718bd3ded79d07d8548e50f7709b47a9f2d4e733b414f6fc754b",
+        "first_update_sha256": "2f25ef61b58763bfa9d9d10a02ee8a4d5024d11985ef29cc46119fa2a3412705",
+        "initial_sha256": "2e4d96a2e2e545cf48b3cb6d2ae858e1daf030a76a1ef65f84375de1a2280a51"
+      },
+      "first_s": [
+        3.6628879,
+        3.6482361
+      ],
+      "gpu": "A80",
+      "load_s": [
+        6.89122321,
+        6.8598758
+      ],
+      "max_alloc_gib": 20.64745569,
+      "max_reserved_gib": 20.9765625,
+      "max_s": 3.00001235,
+      "mean_s": 2.99396302,
+      "median_s": 2.99419106,
+      "min_s": 2.98671724,
+      "padded": 81920,
+      "per_ccu": 375962.6660801,
+      "per_ccu_by_run": [
+        375912.81042339,
+        376012.53496284
+      ],
+      "processed": 80080,
+      "processed_s": 2674.71573165,
+      "rate": 13.1,
+      "reported_per_ccu": 177057.5659231,
+      "reported_seconds": 63.57357929,
+      "seconds": 29.93963024,
+      "spread_pct": 0.02652512,
+      "steps": 10,
+      "sums": 2560,
+      "sums_per_ccu": 23497.66663001,
+      "tracked_ccu_per_short_run": 0.1156686,
+      "unreserved_margin_gib": 58.27416992,
+      "valid": 40960,
+      "valid_per_step": 4096,
+      "valid_s": 1368.08636824,
+      "warm_s": [
+        6.29070655,
+        6.2810195
+      ]
+    },
+    "A80-Q8M": {
+      "average_fixed_ccu": 0.0572968,
+      "average_step_ccu": 0.00977127,
+      "avg_fixed_s": 15.74568644,
+      "avg_load_s": 7.04481853,
+      "capacity_gib": 79.25073242,
+      "case": "Q8M",
+      "cv_step_pct": 0.13775855,
+      "download_marked": [
+        false,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "8962d6852d02ee4a9697bb2082a0171448b1f42d652f1021ce5469a15d742607",
+        "final_sha256": "3e171c5689a4b8e86fff34bf17b02af2400250a643236f25d86d59193b9d2f08",
+        "first_update_sha256": "8a2b3afbc8673a470efaf1d0fe072e61cc535720d6325e7addc60e0ffc925983",
+        "initial_sha256": "2e4d96a2e2e545cf48b3cb6d2ae858e1daf030a76a1ef65f84375de1a2280a51"
+      },
+      "first_s": [
+        3.2669568,
+        3.30621422
+      ],
+      "gpu": "A80",
+      "load_s": [
+        7.09099365,
+        6.99864342
+      ],
+      "max_alloc_gib": 27.85963678,
+      "max_reserved_gib": 30.82617188,
+      "max_s": 2.68784006,
+      "mean_s": 2.68523488,
+      "median_s": 2.68596891,
+      "min_s": 2.6751487,
+      "padded": 81920,
+      "per_ccu": 419188.03062537,
+      "per_ccu_by_run": [
+        419356.06078691,
+        419020.13506461
+      ],
+      "processed": 80080,
+      "processed_s": 2982.23446419,
+      "rate": 13.1,
+      "reported_per_ccu": 192928.78283476,
+      "reported_seconds": 58.34372166,
+      "seconds": 26.85234879,
+      "spread_pct": 0.08013723,
+      "steps": 10,
+      "sums": 2560,
+      "sums_per_ccu": 26199.25191409,
+      "tracked_ccu_per_short_run": 0.10615316,
+      "unreserved_margin_gib": 48.42456055,
+      "valid": 40960,
+      "valid_per_step": 4096,
+      "valid_s": 1525.378667,
+      "warm_s": [
+        5.40809186,
+        5.42047293
+      ]
+    },
+    "L4-Q8": {
+      "average_fixed_ccu": 0.03127719,
+      "average_step_ccu": 0.00101688,
+      "avg_fixed_s": 41.24464357,
+      "avg_load_s": 36.40025786,
+      "capacity_gib": 22.03430176,
+      "case": "Q8",
+      "cv_step_pct": 0.71666996,
+      "download_marked": [
+        true,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "745132e7579b7151d59a67cd74c0c8e103955d5c4080dd21eceeaf01f710f16c",
+        "final_sha256": "4ab60c019ccdc9b1999596362a062dc3db1b7672565ebce0b508ce4c06f064f7",
+        "first_update_sha256": "759780617fa8b623f99740c346620a8d1abd1837ec6e60909190fa5af6ea98bf",
+        "initial_sha256": "5976676a2937d045159c71661545bafa7ab1884580bb52c33f1d3eeee5adebb3"
+      },
+      "first_s": [
+        2.48873491,
+        1.88688001
+      ],
+      "gpu": "L4",
+      "load_s": [
+        65.59588552,
+        7.2046302
+      ],
+      "max_alloc_gib": 18.30721807,
+      "max_reserved_gib": 18.4296875,
+      "max_s": 1.3543993,
+      "mean_s": 1.34093585,
+      "median_s": 1.33884486,
+      "min_s": 1.32745484,
+      "padded": 10240,
+      "per_ccu": 125875.67750909,
+      "per_ccu_by_run": [
+        126672.68895833,
+        125088.63277741
+      ],
+      "processed": 10180,
+      "processed_s": 759.17128991,
+      "rate": 2.73,
+      "reported_per_ccu": 17601.00026766,
+      "reported_seconds": 95.89864566,
+      "seconds": 13.40935851,
+      "spread_pct": 1.2583793,
+      "steps": 10,
+      "sums": 160,
+      "sums_per_ccu": 15734.45968864,
+      "tracked_ccu_per_short_run": 0.03636157,
+      "unreserved_margin_gib": 3.60461426,
+      "valid": 1280,
+      "valid_per_step": 128,
+      "valid_s": 95.45572211,
+      "warm_s": [
+        2.64576672,
+        2.66738977
+      ]
+    },
+    "L4-Q8L": {
+      "average_fixed_ccu": 0.03322867,
+      "average_step_ccu": 0.00928435,
+      "avg_fixed_s": 43.81802167,
+      "avg_load_s": 6.61831519,
+      "capacity_gib": 22.03430176,
+      "case": "Q8L",
+      "cv_step_pct": 0.63144738,
+      "download_marked": [
+        false,
+        false
+      ],
+      "fingerprints": {
+        "data_sha256": "8962d6852d02ee4a9697bb2082a0171448b1f42d652f1021ce5469a15d742607",
+        "final_sha256": "35dec065482180ef2d650d756a745064cc1ce58222573d5ee27c379320c6d437",
+        "first_update_sha256": "598fa22bf5ee18b16be22d41da2cb8224af66fc664e62d7a782891bf9ca15491",
+        "initial_sha256": "5976676a2937d045159c71661545bafa7ab1884580bb52c33f1d3eeee5adebb3"
+      },
+      "first_s": [
+        12.55993,
+        12.58235553
+      ],
+      "gpu": "L4",
+      "load_s": [
+        6.65030565,
+        6.58632473
+      ],
+      "max_alloc_gib": 20.64745569,
+      "max_reserved_gib": 20.9765625,
+      "max_s": 12.37080487,
+      "mean_s": 12.24309993,
+      "median_s": 12.24067457,
+      "min_s": 12.15151594,
+      "padded": 81920,
+      "per_ccu": 441172.47357173,
+      "per_ccu_by_run": [
+        441057.11668552,
+        441287.89081608
+      ],
+      "processed": 80080,
+      "processed_s": 654.08271143,
+      "rate": 2.73,
+      "reported_per_ccu": 257123.56459257,
+      "reported_seconds": 210.06704266,
+      "seconds": 122.43099932,
+      "spread_pct": 0.05230927,
+      "steps": 10,
+      "sums": 2560,
+      "sums_per_ccu": 27573.27959823,
+      "tracked_ccu_per_short_run": 0.07965042,
+      "unreserved_margin_gib": 1.05773926,
+      "valid": 40960,
+      "valid_per_step": 4096,
+      "valid_s": 334.55579246,
+      "warm_s": [
+        24.61083311,
+        24.64629431
+      ]
+    }
+  },
+  "timing_observations": 160
+}

@@ -1,0 +1,10 @@
+left,right,same_data_sha256,same_initial_sha256,same_first_update_sha256,same_final_sha256,same_loss,same_grad
+L4-Q8,A40-Q8,1,0,0,0,0,0
+L4-Q8,A80-Q8,1,0,0,0,0,0
+L4-Q8L,A40-Q8L,1,0,0,0,0,0
+L4-Q8L,A80-Q8L,1,0,0,0,0,0
+A40-Q8,A80-Q8,1,1,1,1,1,1
+A40-Q8L,A40-Q8M,1,1,0,0,0,0
+A40-Q8L,A80-Q8L,1,1,1,1,1,1
+A40-Q8M,A80-Q8M,1,1,1,1,1,1
+A80-Q8L,A80-Q8M,1,1,0,0,0,0
